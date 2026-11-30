@@ -56,12 +56,6 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ApproveRequestForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ApproveRequestForm.Designer.cs">
-      <DependentUpon>ApproveRequestForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="BarangayClearanceForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -91,6 +85,18 @@
     </Compile>
     <Compile Include="CertificateScholarship.Designer.cs">
       <DependentUpon>CertificateScholarship.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewHouseholdFunction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="viewHouseholdFunction.Designer.cs">
+      <DependentUpon>viewHouseholdFunction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewingFunctions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="viewingFunctions.Designer.cs">
+      <DependentUpon>viewingFunctions.cs</DependentUpon>
     </Compile>
     <Compile Include="CreateRequestForm.cs">
       <SubType>Form</SubType>
@@ -206,32 +212,8 @@
     <Compile Include="Form9.Designer.cs">
       <DependentUpon>Form9.cs</DependentUpon>
     </Compile>
-    <Compile Include="MarkReadyForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="MarkReadyForm.Designer.cs">
-      <DependentUpon>MarkReadyForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="MarkReleasedForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="MarkReleasedForm.Designer.cs">
-      <DependentUpon>MarkReleasedForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="ProcessRequestForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ProcessRequestForm.Designer.cs">
-      <DependentUpon>ProcessRequestForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="RejectRequestForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="RejectRequestForm.Designer.cs">
-      <DependentUpon>RejectRequestForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="ResidentDashboard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -244,15 +226,6 @@
     <Compile Include="residentProfileForm.Designer.cs">
       <DependentUpon>residentProfileForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="SearchRequestForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="SearchRequestForm.Designer.cs">
-      <DependentUpon>SearchRequestForm.cs</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="ApproveRequestForm.resx">
-      <DependentUpon>ApproveRequestForm.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="BarangayClearanceForm.resx">
       <DependentUpon>BarangayClearanceForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -267,6 +240,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CertificateScholarship.resx">
       <DependentUpon>CertificateScholarship.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewHouseholdFunction.resx">
+      <DependentUpon>viewHouseholdFunction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewingFunctions.resx">
+      <DependentUpon>viewingFunctions.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="CreateRequestForm.resx">
       <DependentUpon>CreateRequestForm.cs</DependentUpon>
@@ -325,15 +304,6 @@
     <EmbeddedResource Include="Form9.resx">
       <DependentUpon>Form9.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MarkReadyForm.resx">
-      <DependentUpon>MarkReadyForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MarkReleasedForm.resx">
-      <DependentUpon>MarkReleasedForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ProcessRequestForm.resx">
-      <DependentUpon>ProcessRequestForm.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -344,17 +314,11 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
-    <EmbeddedResource Include="RejectRequestForm.resx">
-      <DependentUpon>RejectRequestForm.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="ResidentDashboard.resx">
       <DependentUpon>ResidentDashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="residentProfileForm.resx">
       <DependentUpon>residentProfileForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="SearchRequestForm.resx">
-      <DependentUpon>SearchRequestForm.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

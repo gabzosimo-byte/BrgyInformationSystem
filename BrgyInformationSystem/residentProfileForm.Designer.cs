@@ -32,6 +32,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(residentProfileForm));
             this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.pnlHeader = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2PictureBox4 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.lblStatus = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.guna2ControlBoxClose = new Guna.UI2.WinForms.Guna2ControlBox();
@@ -41,9 +42,7 @@
             this.guna2HtmlLabel1 = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.pnlResidentInfo = new Guna.UI2.WinForms.Guna2Panel();
             this.lblFirstNameValue = new System.Windows.Forms.Label();
-            this.lblMiddleNameValue = new System.Windows.Forms.Label();
             this.lblFirstName = new System.Windows.Forms.Label();
-            this.lblMiddleName = new System.Windows.Forms.Label();
             this.lblResidentSexValue = new System.Windows.Forms.Label();
             this.lblResidentAgeValue = new System.Windows.Forms.Label();
             this.lblResidentBirthDateValue = new System.Windows.Forms.Label();
@@ -58,6 +57,7 @@
             this.picResident = new Guna.UI2.WinForms.Guna2CirclePictureBox();
             this.pnlPersonalInfo = new Guna.UI2.WinForms.Guna2Panel();
             this.personalinformationPanel = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.personalInformation = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
             this.lblVotersValue = new System.Windows.Forms.Label();
@@ -71,10 +71,8 @@
             this.pnlContact = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Panel4 = new Guna.UI2.WinForms.Guna2Panel();
             this.contactAndAddressPanel = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.contactAndAddress = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.blRegistrationDateValue = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.lblRegistrationDate = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.btnEdit = new Guna.UI2.WinForms.Guna2Button();
             this.lblHouseholdValue = new System.Windows.Forms.Label();
             this.lblHousehold = new System.Windows.Forms.Label();
             this.lblEmailValue = new System.Windows.Forms.Label();
@@ -83,26 +81,26 @@
             this.lblContact = new System.Windows.Forms.Label();
             this.lblAddressValue = new System.Windows.Forms.Label();
             this.lblAddress = new System.Windows.Forms.Label();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.blRegistrationDateValue = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.lblRegistrationDate = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.btnEdit = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Panel5 = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2PictureBox3 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2HtmlLabel2 = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.guna2PictureBox4 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox4)).BeginInit();
             this.guna2Panel1.SuspendLayout();
             this.pnlProfile.SuspendLayout();
             this.pnlResidentInfo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picResident)).BeginInit();
             this.pnlPersonalInfo.SuspendLayout();
             this.personalinformationPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.pnlContact.SuspendLayout();
             this.contactAndAddressPanel.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).BeginInit();
             this.guna2Panel5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox4)).BeginInit();
             this.SuspendLayout();
             // 
             // guna2BorderlessForm1
@@ -123,8 +121,22 @@
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Name = "pnlHeader";
             this.pnlHeader.ShadowDecoration.Color = System.Drawing.Color.DimGray;
-            this.pnlHeader.Size = new System.Drawing.Size(1084, 100);
+            this.pnlHeader.Size = new System.Drawing.Size(1553, 100);
             this.pnlHeader.TabIndex = 0;
+            // 
+            // guna2PictureBox4
+            // 
+            this.guna2PictureBox4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.guna2PictureBox4.BorderRadius = 25;
+            this.guna2PictureBox4.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.guna2PictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox4.Image")));
+            this.guna2PictureBox4.ImageRotate = 0F;
+            this.guna2PictureBox4.Location = new System.Drawing.Point(12, 12);
+            this.guna2PictureBox4.Name = "guna2PictureBox4";
+            this.guna2PictureBox4.Size = new System.Drawing.Size(69, 70);
+            this.guna2PictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox4.TabIndex = 5;
+            this.guna2PictureBox4.TabStop = false;
             // 
             // guna2Panel1
             // 
@@ -132,7 +144,7 @@
             this.guna2Panel1.BorderRadius = 20;
             this.guna2Panel1.Controls.Add(this.lblStatus);
             this.guna2Panel1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(187)))), ((int)(((byte)(247)))), ((int)(((byte)(208)))));
-            this.guna2Panel1.Location = new System.Drawing.Point(986, 37);
+            this.guna2Panel1.Location = new System.Drawing.Point(1457, 37);
             this.guna2Panel1.Name = "guna2Panel1";
             this.guna2Panel1.Size = new System.Drawing.Size(84, 30);
             this.guna2Panel1.TabIndex = 0;
@@ -153,7 +165,7 @@
             this.guna2ControlBoxClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.guna2ControlBoxClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.guna2ControlBoxClose.IconColor = System.Drawing.Color.White;
-            this.guna2ControlBoxClose.Location = new System.Drawing.Point(982, 0);
+            this.guna2ControlBoxClose.Location = new System.Drawing.Point(1451, 0);
             this.guna2ControlBoxClose.Name = "guna2ControlBoxClose";
             this.guna2ControlBoxClose.PressedColor = System.Drawing.Color.Red;
             this.guna2ControlBoxClose.Size = new System.Drawing.Size(102, 22);
@@ -182,7 +194,7 @@
             this.pnlProfile.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
             this.pnlProfile.Location = new System.Drawing.Point(0, 100);
             this.pnlProfile.Name = "pnlProfile";
-            this.pnlProfile.Size = new System.Drawing.Size(1084, 250);
+            this.pnlProfile.Size = new System.Drawing.Size(1553, 250);
             this.pnlProfile.TabIndex = 1;
             // 
             // guna2Panel2
@@ -207,9 +219,7 @@
             // 
             this.pnlResidentInfo.BorderRadius = 10;
             this.pnlResidentInfo.Controls.Add(this.lblFirstNameValue);
-            this.pnlResidentInfo.Controls.Add(this.lblMiddleNameValue);
             this.pnlResidentInfo.Controls.Add(this.lblFirstName);
-            this.pnlResidentInfo.Controls.Add(this.lblMiddleName);
             this.pnlResidentInfo.Controls.Add(this.lblResidentSexValue);
             this.pnlResidentInfo.Controls.Add(this.lblResidentAgeValue);
             this.pnlResidentInfo.Controls.Add(this.lblResidentBirthDateValue);
@@ -231,44 +241,22 @@
             this.lblFirstNameValue.AutoSize = true;
             this.lblFirstNameValue.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFirstNameValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
-            this.lblFirstNameValue.Location = new System.Drawing.Point(122, 136);
+            this.lblFirstNameValue.Location = new System.Drawing.Point(122, 97);
             this.lblFirstNameValue.Name = "lblFirstNameValue";
             this.lblFirstNameValue.Size = new System.Drawing.Size(105, 17);
             this.lblFirstNameValue.TabIndex = 15;
             this.lblFirstNameValue.Text = "FirstNameValue";
-            // 
-            // lblMiddleNameValue
-            // 
-            this.lblMiddleNameValue.AutoSize = true;
-            this.lblMiddleNameValue.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMiddleNameValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
-            this.lblMiddleNameValue.Location = new System.Drawing.Point(122, 95);
-            this.lblMiddleNameValue.Name = "lblMiddleNameValue";
-            this.lblMiddleNameValue.Size = new System.Drawing.Size(121, 17);
-            this.lblMiddleNameValue.TabIndex = 14;
-            this.lblMiddleNameValue.Text = "MiddleNameValue";
             // 
             // lblFirstName
             // 
             this.lblFirstName.AutoSize = true;
             this.lblFirstName.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFirstName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.lblFirstName.Location = new System.Drawing.Point(17, 138);
+            this.lblFirstName.Location = new System.Drawing.Point(17, 97);
             this.lblFirstName.Name = "lblFirstName";
             this.lblFirstName.Size = new System.Drawing.Size(70, 15);
             this.lblFirstName.TabIndex = 13;
             this.lblFirstName.Text = "First Name:";
-            // 
-            // lblMiddleName
-            // 
-            this.lblMiddleName.AutoSize = true;
-            this.lblMiddleName.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMiddleName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.lblMiddleName.Location = new System.Drawing.Point(18, 97);
-            this.lblMiddleName.Name = "lblMiddleName";
-            this.lblMiddleName.Size = new System.Drawing.Size(84, 15);
-            this.lblMiddleName.TabIndex = 12;
-            this.lblMiddleName.Text = "Middle Name:";
             // 
             // lblResidentSexValue
             // 
@@ -427,7 +415,7 @@
             this.pnlPersonalInfo.FillColor = System.Drawing.Color.White;
             this.pnlPersonalInfo.Location = new System.Drawing.Point(30, 370);
             this.pnlPersonalInfo.Name = "pnlPersonalInfo";
-            this.pnlPersonalInfo.Size = new System.Drawing.Size(1040, 120);
+            this.pnlPersonalInfo.Size = new System.Drawing.Size(1511, 120);
             this.pnlPersonalInfo.TabIndex = 2;
             // 
             // personalinformationPanel
@@ -438,8 +426,22 @@
             this.personalinformationPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
             this.personalinformationPanel.Location = new System.Drawing.Point(6, 3);
             this.personalinformationPanel.Name = "personalinformationPanel";
-            this.personalinformationPanel.Size = new System.Drawing.Size(1030, 38);
+            this.personalinformationPanel.Size = new System.Drawing.Size(1502, 38);
             this.personalinformationPanel.TabIndex = 14;
+            // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
+            this.guna2PictureBox1.BorderRadius = 25;
+            this.guna2PictureBox1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
+            this.guna2PictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox1.Image")));
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(3, 3);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(52, 30);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 4;
+            this.guna2PictureBox1.TabStop = false;
             // 
             // personalInformation
             // 
@@ -563,7 +565,7 @@
             this.pnlContact.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.pnlContact.Location = new System.Drawing.Point(30, 505);
             this.pnlContact.Name = "pnlContact";
-            this.pnlContact.Size = new System.Drawing.Size(1040, 140);
+            this.pnlContact.Size = new System.Drawing.Size(1511, 140);
             this.pnlContact.TabIndex = 3;
             // 
             // guna2Panel4
@@ -582,8 +584,22 @@
             this.contactAndAddressPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
             this.contactAndAddressPanel.Location = new System.Drawing.Point(5, 3);
             this.contactAndAddressPanel.Name = "contactAndAddressPanel";
-            this.contactAndAddressPanel.Size = new System.Drawing.Size(1033, 32);
+            this.contactAndAddressPanel.Size = new System.Drawing.Size(1503, 32);
             this.contactAndAddressPanel.TabIndex = 23;
+            // 
+            // guna2PictureBox2
+            // 
+            this.guna2PictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
+            this.guna2PictureBox2.BorderRadius = 25;
+            this.guna2PictureBox2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
+            this.guna2PictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox2.Image")));
+            this.guna2PictureBox2.ImageRotate = 0F;
+            this.guna2PictureBox2.Location = new System.Drawing.Point(4, 3);
+            this.guna2PictureBox2.Name = "guna2PictureBox2";
+            this.guna2PictureBox2.Size = new System.Drawing.Size(52, 26);
+            this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox2.TabIndex = 5;
+            this.guna2PictureBox2.TabStop = false;
             // 
             // contactAndAddress
             // 
@@ -595,46 +611,6 @@
             this.contactAndAddress.TabIndex = 11;
             this.contactAndAddress.Text = "CONTACT AND ADDRESS";
             // 
-            // blRegistrationDateValue
-            // 
-            this.blRegistrationDateValue.BackColor = System.Drawing.Color.Transparent;
-            this.blRegistrationDateValue.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.blRegistrationDateValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
-            this.blRegistrationDateValue.Location = new System.Drawing.Point(253, 23);
-            this.blRegistrationDateValue.Name = "blRegistrationDateValue";
-            this.blRegistrationDateValue.Size = new System.Drawing.Size(144, 23);
-            this.blRegistrationDateValue.TabIndex = 22;
-            this.blRegistrationDateValue.Text = "Registration Value";
-            // 
-            // lblRegistrationDate
-            // 
-            this.lblRegistrationDate.BackColor = System.Drawing.Color.Transparent;
-            this.lblRegistrationDate.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRegistrationDate.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
-            this.lblRegistrationDate.Location = new System.Drawing.Point(67, 14);
-            this.lblRegistrationDate.Name = "lblRegistrationDate";
-            this.lblRegistrationDate.Size = new System.Drawing.Size(180, 32);
-            this.lblRegistrationDate.TabIndex = 21;
-            this.lblRegistrationDate.Text = "Registration Date:";
-            // 
-            // btnEdit
-            // 
-            this.btnEdit.BorderRadius = 8;
-            this.btnEdit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnEdit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnEdit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnEdit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnEdit.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnEdit.FocusedColor = System.Drawing.Color.White;
-            this.btnEdit.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnEdit.ForeColor = System.Drawing.Color.White;
-            this.btnEdit.Location = new System.Drawing.Point(888, 14);
-            this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Size = new System.Drawing.Size(140, 40);
-            this.btnEdit.TabIndex = 20;
-            this.btnEdit.Text = "EDIT PROFILE";
-            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
-            // 
             // lblHouseholdValue
             // 
             this.lblHouseholdValue.AutoSize = true;
@@ -642,9 +618,9 @@
             this.lblHouseholdValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
             this.lblHouseholdValue.Location = new System.Drawing.Point(741, 78);
             this.lblHouseholdValue.Name = "lblHouseholdValue";
-            this.lblHouseholdValue.Size = new System.Drawing.Size(101, 17);
+            this.lblHouseholdValue.Size = new System.Drawing.Size(109, 17);
             this.lblHouseholdValue.TabIndex = 19;
-            this.lblHouseholdValue.Text = "HouseholValue";
+            this.lblHouseholdValue.Text = "HouseholdValue";
             // 
             // lblHousehold
             // 
@@ -723,33 +699,45 @@
             this.lblAddress.TabIndex = 12;
             this.lblAddress.Text = "Address:";
             // 
-            // guna2PictureBox1
+            // blRegistrationDateValue
             // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
-            this.guna2PictureBox1.BorderRadius = 25;
-            this.guna2PictureBox1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
-            this.guna2PictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox1.Image")));
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(3, 3);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(52, 30);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 4;
-            this.guna2PictureBox1.TabStop = false;
+            this.blRegistrationDateValue.BackColor = System.Drawing.Color.Transparent;
+            this.blRegistrationDateValue.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.blRegistrationDateValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
+            this.blRegistrationDateValue.Location = new System.Drawing.Point(253, 23);
+            this.blRegistrationDateValue.Name = "blRegistrationDateValue";
+            this.blRegistrationDateValue.Size = new System.Drawing.Size(144, 23);
+            this.blRegistrationDateValue.TabIndex = 22;
+            this.blRegistrationDateValue.Text = "Registration Value";
             // 
-            // guna2PictureBox2
+            // lblRegistrationDate
             // 
-            this.guna2PictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
-            this.guna2PictureBox2.BorderRadius = 25;
-            this.guna2PictureBox2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
-            this.guna2PictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox2.Image")));
-            this.guna2PictureBox2.ImageRotate = 0F;
-            this.guna2PictureBox2.Location = new System.Drawing.Point(4, 3);
-            this.guna2PictureBox2.Name = "guna2PictureBox2";
-            this.guna2PictureBox2.Size = new System.Drawing.Size(52, 26);
-            this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox2.TabIndex = 5;
-            this.guna2PictureBox2.TabStop = false;
+            this.lblRegistrationDate.BackColor = System.Drawing.Color.Transparent;
+            this.lblRegistrationDate.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRegistrationDate.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(41)))), ((int)(((byte)(55)))));
+            this.lblRegistrationDate.Location = new System.Drawing.Point(67, 14);
+            this.lblRegistrationDate.Name = "lblRegistrationDate";
+            this.lblRegistrationDate.Size = new System.Drawing.Size(180, 32);
+            this.lblRegistrationDate.TabIndex = 21;
+            this.lblRegistrationDate.Text = "Registration Date:";
+            // 
+            // btnEdit
+            // 
+            this.btnEdit.BorderRadius = 8;
+            this.btnEdit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnEdit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnEdit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnEdit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnEdit.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnEdit.FocusedColor = System.Drawing.Color.White;
+            this.btnEdit.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnEdit.ForeColor = System.Drawing.Color.White;
+            this.btnEdit.Location = new System.Drawing.Point(1368, 14);
+            this.btnEdit.Name = "btnEdit";
+            this.btnEdit.Size = new System.Drawing.Size(140, 40);
+            this.btnEdit.TabIndex = 20;
+            this.btnEdit.Text = "EDIT PROFILE";
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             // 
             // guna2Panel5
             // 
@@ -762,7 +750,7 @@
             this.guna2Panel5.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(243)))), ((int)(((byte)(255)))));
             this.guna2Panel5.Location = new System.Drawing.Point(30, 648);
             this.guna2Panel5.Name = "guna2Panel5";
-            this.guna2Panel5.Size = new System.Drawing.Size(1042, 68);
+            this.guna2Panel5.Size = new System.Drawing.Size(1511, 68);
             this.guna2Panel5.TabIndex = 24;
             // 
             // guna2PictureBox3
@@ -787,27 +775,14 @@
             this.guna2HtmlLabel2.Name = "guna2HtmlLabel2";
             this.guna2HtmlLabel2.Size = new System.Drawing.Size(3, 2);
             this.guna2HtmlLabel2.TabIndex = 11;
-            // 
-            // guna2PictureBox4
-            // 
-            this.guna2PictureBox4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.guna2PictureBox4.BorderRadius = 25;
-            this.guna2PictureBox4.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.guna2PictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox4.Image")));
-            this.guna2PictureBox4.ImageRotate = 0F;
-            this.guna2PictureBox4.Location = new System.Drawing.Point(12, 12);
-            this.guna2PictureBox4.Name = "guna2PictureBox4";
-            this.guna2PictureBox4.Size = new System.Drawing.Size(69, 70);
-            this.guna2PictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox4.TabIndex = 5;
-            this.guna2PictureBox4.TabStop = false;
+            this.guna2HtmlLabel2.Text = null;
             // 
             // residentProfileForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(248)))), ((int)(((byte)(252)))));
-            this.ClientSize = new System.Drawing.Size(1084, 746);
+            this.ClientSize = new System.Drawing.Size(1553, 847);
             this.Controls.Add(this.guna2Panel5);
             this.Controls.Add(this.pnlContact);
             this.Controls.Add(this.pnlPersonalInfo);
@@ -820,6 +795,7 @@
             this.Text = "residentProfileForm";
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox4)).EndInit();
             this.guna2Panel1.ResumeLayout(false);
             this.guna2Panel1.PerformLayout();
             this.pnlProfile.ResumeLayout(false);
@@ -831,16 +807,15 @@
             this.pnlPersonalInfo.PerformLayout();
             this.personalinformationPanel.ResumeLayout(false);
             this.personalinformationPanel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.pnlContact.ResumeLayout(false);
             this.pnlContact.PerformLayout();
             this.contactAndAddressPanel.ResumeLayout(false);
             this.contactAndAddressPanel.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).EndInit();
             this.guna2Panel5.ResumeLayout(false);
             this.guna2Panel5.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox4)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -893,9 +868,7 @@
         private Guna.UI2.WinForms.Guna2ControlBox guna2ControlBoxClose;
         private Guna.UI2.WinForms.Guna2Panel guna2Panel2;
         private System.Windows.Forms.Label lblFirstNameValue;
-        private System.Windows.Forms.Label lblMiddleNameValue;
         private System.Windows.Forms.Label lblFirstName;
-        private System.Windows.Forms.Label lblMiddleName;
         private Guna.UI2.WinForms.Guna2Panel guna2Panel3;
         private Guna.UI2.WinForms.Guna2Panel personalinformationPanel;
         private Guna.UI2.WinForms.Guna2Panel contactAndAddressPanel;

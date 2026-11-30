@@ -126,7 +126,7 @@
             this.guna2Panel1.Controls.Add(this.picResident);
             this.guna2Panel1.Location = new System.Drawing.Point(34, 225);
             this.guna2Panel1.Name = "guna2Panel1";
-            this.guna2Panel1.Size = new System.Drawing.Size(1468, 145);
+            this.guna2Panel1.Size = new System.Drawing.Size(1468, 117);
             this.guna2Panel1.TabIndex = 6;
             // 
             // lblResidentID
@@ -134,7 +134,7 @@
             this.lblResidentID.BackColor = System.Drawing.Color.Transparent;
             this.lblResidentID.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblResidentID.ForeColor = System.Drawing.Color.Black;
-            this.lblResidentID.Location = new System.Drawing.Point(215, 82);
+            this.lblResidentID.Location = new System.Drawing.Point(215, 59);
             this.lblResidentID.Name = "lblResidentID";
             this.lblResidentID.Size = new System.Drawing.Size(115, 32);
             this.lblResidentID.TabIndex = 8;
@@ -144,7 +144,7 @@
             // 
             this.lblResidentName.BackColor = System.Drawing.Color.Transparent;
             this.lblResidentName.Font = new System.Drawing.Font("Segoe UI", 24.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblResidentName.Location = new System.Drawing.Point(215, 25);
+            this.lblResidentName.Location = new System.Drawing.Point(215, 6);
             this.lblResidentName.Name = "lblResidentName";
             this.lblResidentName.Size = new System.Drawing.Size(248, 47);
             this.lblResidentName.TabIndex = 7;
@@ -156,9 +156,9 @@
             this.picResident.FillColor = System.Drawing.Color.Transparent;
             this.picResident.Image = ((System.Drawing.Image)(resources.GetObject("picResident.Image")));
             this.picResident.ImageRotate = 0F;
-            this.picResident.Location = new System.Drawing.Point(35, 6);
+            this.picResident.Location = new System.Drawing.Point(3, 3);
             this.picResident.Name = "picResident";
-            this.picResident.Size = new System.Drawing.Size(135, 133);
+            this.picResident.Size = new System.Drawing.Size(105, 108);
             this.picResident.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picResident.TabIndex = 7;
             this.picResident.TabStop = false;
@@ -174,9 +174,9 @@
             this.pnlCreateRequest.Controls.Add(this.lblRequestTitle);
             this.pnlCreateRequest.Controls.Add(this.picDocument);
             this.pnlCreateRequest.FillColor = System.Drawing.Color.White;
-            this.pnlCreateRequest.Location = new System.Drawing.Point(34, 405);
+            this.pnlCreateRequest.Location = new System.Drawing.Point(34, 348);
             this.pnlCreateRequest.Name = "pnlCreateRequest";
-            this.pnlCreateRequest.Size = new System.Drawing.Size(1468, 487);
+            this.pnlCreateRequest.Size = new System.Drawing.Size(1468, 448);
             this.pnlCreateRequest.TabIndex = 7;
             // 
             // btnCreateRequest
@@ -189,7 +189,7 @@
             this.btnCreateRequest.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(55)))), ((int)(((byte)(102)))));
             this.btnCreateRequest.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCreateRequest.ForeColor = System.Drawing.Color.White;
-            this.btnCreateRequest.Location = new System.Drawing.Point(474, 365);
+            this.btnCreateRequest.Location = new System.Drawing.Point(473, 273);
             this.btnCreateRequest.Name = "btnCreateRequest";
             this.btnCreateRequest.Size = new System.Drawing.Size(530, 90);
             this.btnCreateRequest.TabIndex = 4;
@@ -201,7 +201,7 @@
             this.lblRequestInstruction.BackColor = System.Drawing.Color.Transparent;
             this.lblRequestInstruction.Font = new System.Drawing.Font("Segoe UI", 17.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblRequestInstruction.ForeColor = System.Drawing.Color.Black;
-            this.lblRequestInstruction.Location = new System.Drawing.Point(370, 305);
+            this.lblRequestInstruction.Location = new System.Drawing.Point(390, 239);
             this.lblRequestInstruction.Name = "lblRequestInstruction";
             this.lblRequestInstruction.Size = new System.Drawing.Size(715, 31);
             this.lblRequestInstruction.TabIndex = 3;
@@ -213,7 +213,7 @@
             this.lblRequestDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblRequestDescription.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblRequestDescription.ForeColor = System.Drawing.Color.Black;
-            this.lblRequestDescription.Location = new System.Drawing.Point(467, 259);
+            this.lblRequestDescription.Location = new System.Drawing.Point(468, 207);
             this.lblRequestDescription.Name = "lblRequestDescription";
             this.lblRequestDescription.Size = new System.Drawing.Size(547, 32);
             this.lblRequestDescription.TabIndex = 2;
@@ -223,7 +223,7 @@
             // 
             this.lblRequestTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblRequestTitle.Font = new System.Drawing.Font("Segoe UI", 32.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRequestTitle.Location = new System.Drawing.Point(473, 185);
+            this.lblRequestTitle.Location = new System.Drawing.Point(473, 143);
             this.lblRequestTitle.Name = "lblRequestTitle";
             this.lblRequestTitle.Size = new System.Drawing.Size(530, 61);
             this.lblRequestTitle.TabIndex = 1;
@@ -235,9 +235,9 @@
             this.picDocument.BackColor = System.Drawing.Color.Transparent;
             this.picDocument.Image = ((System.Drawing.Image)(resources.GetObject("picDocument.Image")));
             this.picDocument.ImageRotate = 0F;
-            this.picDocument.Location = new System.Drawing.Point(650, 25);
+            this.picDocument.Location = new System.Drawing.Point(680, 25);
             this.picDocument.Name = "picDocument";
-            this.picDocument.Size = new System.Drawing.Size(165, 150);
+            this.picDocument.Size = new System.Drawing.Size(105, 112);
             this.picDocument.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picDocument.TabIndex = 0;
             this.picDocument.TabStop = false;
@@ -247,7 +247,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.ClientSize = new System.Drawing.Size(1520, 935);
+            this.ClientSize = new System.Drawing.Size(1537, 808);
             this.Controls.Add(this.pnlCreateRequest);
             this.Controls.Add(this.guna2Panel1);
             this.Controls.Add(this.picBarangayHall);
@@ -256,6 +256,7 @@
             this.Controls.Add(this.pnlDivider);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.pnlHeader);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "ResidentDashboard";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "ResidentDashboard";

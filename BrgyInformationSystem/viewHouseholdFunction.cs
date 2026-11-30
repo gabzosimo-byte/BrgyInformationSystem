@@ -10,14 +10,24 @@ using System.Windows.Forms;
 
 namespace BrgyInformationSystem
 {
-    public partial class RejectRequestForm : Form
+    public partial class viewHouseholdFunction: Form
     {
-        public RejectRequestForm()
+        public viewHouseholdFunction()
         {
             InitializeComponent();
         }
 
-        private void btnCancel_Click(object sender, EventArgs e)
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void guna2Panel11_Paint(object sender, PaintEventArgs e)
         {
 
         }
