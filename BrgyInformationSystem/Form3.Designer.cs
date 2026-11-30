@@ -65,6 +65,13 @@
             this.label13 = new System.Windows.Forms.Label();
             this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
+            this.guna2Panel4.SuspendLayout();
             this.guna2Panel5.SuspendLayout();
             this.guna2Panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvHousehold)).BeginInit();
@@ -75,41 +82,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
-            // guna2Panel4
-            // 
-            this.guna2Panel4.Controls.Add(this.label6);
-            this.guna2Panel4.Controls.Add(this.label5);
-            this.guna2Panel4.FillColor = System.Drawing.SystemColors.ActiveCaption;
-            this.guna2Panel4.Location = new System.Drawing.Point(1176, 112);
-            this.guna2Panel4.Name = "guna2Panel4";
-            this.guna2Panel4.Size = new System.Drawing.Size(202, 72);
-            this.guna2Panel4.TabIndex = 4;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.BackColor = System.Drawing.Color.Transparent;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label6.Location = new System.Drawing.Point(17, 32);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(182, 20);
-            this.label6.TabIndex = 5;
-            this.label6.Text = "totalHousehold Value";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Transparent;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label5.Location = new System.Drawing.Point(35, 4);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(114, 16);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Total Households";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
-            // 
             // label4
             // 
             this.label4.AutoSize = true;
@@ -118,17 +90,17 @@
             this.label4.Location = new System.Drawing.Point(385, 153);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(488, 20);
-            this.label4.TabIndex = 1;
-            this.label4.Text = "Manage household information, view, records, and generate reports.";
-            // 
-            // guna2Panel5
-            // 
-            this.guna2Panel5.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.guna2Panel5.BorderRadius = 30;
             this.guna2Panel5.Controls.Add(this.guna2Panel3);
             this.guna2Panel5.Location = new System.Drawing.Point(288, 197);
-            this.guna2Panel5.Name = "guna2Panel5";
+            this.guna2Panel5.Location = new System.Drawing.Point(296, 299);
             this.guna2Panel5.Size = new System.Drawing.Size(1125, 600);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
+            this.guna2Panel5.Size = new System.Drawing.Size(1117, 413);
             this.guna2Panel5.TabIndex = 4;
             // 
             // guna2Panel3
@@ -329,11 +301,11 @@
             // 
             // guna2Separator3
             // 
-            this.guna2Separator3.FillColor = System.Drawing.Color.Black;
-            this.guna2Separator3.Location = new System.Drawing.Point(37, 418);
-            this.guna2Separator3.Name = "guna2Separator3";
-            this.guna2Separator3.Size = new System.Drawing.Size(191, 10);
-            this.guna2Separator3.TabIndex = 25;
+            // 
+            // 
+            // 
+            // 
+            // 
             // 
             // guna2Button23
             // 
@@ -497,18 +469,15 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1425, 809);
+            this.ClientSize = new System.Drawing.Size(1563, 809);
             this.Controls.Add(this.guna2Panel2);
             this.Controls.Add(this.guna2Panel1);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.guna2Panel4);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.guna2PictureBox2);
             this.Controls.Add(this.guna2Panel5);
             this.Name = "FrmManageHouseholds";
             this.Text = "FrmManageHouseholds";
-            this.guna2Panel4.ResumeLayout(false);
-            this.guna2Panel4.PerformLayout();
             this.guna2Panel5.ResumeLayout(false);
             this.guna2Panel3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvHousehold)).EndInit();
@@ -528,9 +497,6 @@
         #endregion
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox2;
         private System.Windows.Forms.Label label4;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label6;
         private Guna.UI2.WinForms.Guna2Panel guna2Panel5;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label3;
@@ -558,5 +524,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn totalMember;
         private Guna.UI2.WinForms.Guna2Button searchButton;
         private Guna.UI2.WinForms.Guna2Button viewButton;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private Guna.UI2.WinForms.Guna2Panel guna2Panel4;
     }
 }
