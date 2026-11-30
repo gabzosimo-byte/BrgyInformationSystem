@@ -45,7 +45,6 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.guna2VSeparator1 = new Guna.UI2.WinForms.Guna2VSeparator();
-            this.guna2PictureBox3 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Panel11 = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Panel17 = new Guna.UI2.WinForms.Guna2Panel();
             this.label21 = new System.Windows.Forms.Label();
@@ -60,28 +59,29 @@
             this.guna2Button20 = new Guna.UI2.WinForms.Guna2Button();
             this.label18 = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
-            this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.guna2Separator3 = new Guna.UI2.WinForms.Guna2Separator();
-            this.guna2Button23 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Separator1 = new Guna.UI2.WinForms.Guna2Separator();
+            this.label2 = new System.Windows.Forms.Label();
+            this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
+            this.label20 = new System.Windows.Forms.Label();
+            this.guna2Button23 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button11 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Button6 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button3 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button2 = new Guna.UI2.WinForms.Guna2Button();
-            this.label2 = new System.Windows.Forms.Label();
-            this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
-            this.label20 = new System.Windows.Forms.Label();
+            this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.guna2PictureBox3 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2Panel4.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).BeginInit();
             this.guna2Panel11.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).BeginInit();
             this.guna2Panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.guna2Panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).BeginInit();
             this.SuspendLayout();
             // 
             // guna2Panel4
@@ -104,7 +104,7 @@
             this.guna2Panel4.Controls.Add(this.guna2VSeparator1);
             this.guna2Panel4.Controls.Add(this.guna2PictureBox3);
             this.guna2Panel4.FillColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.guna2Panel4.Location = new System.Drawing.Point(288, 228);
+            this.guna2Panel4.Location = new System.Drawing.Point(353, 243);
             this.guna2Panel4.Name = "guna2Panel4";
             this.guna2Panel4.Size = new System.Drawing.Size(1148, 200);
             this.guna2Panel4.TabIndex = 24;
@@ -284,28 +284,12 @@
             this.guna2VSeparator1.TabIndex = 26;
             this.guna2VSeparator1.Click += new System.EventHandler(this.guna2VSeparator1_Click);
             // 
-            // guna2PictureBox3
-            // 
-            this.guna2PictureBox3.AutoRoundedCorners = true;
-            this.guna2PictureBox3.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.guna2PictureBox3.BorderRadius = 50;
-            this.guna2PictureBox3.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.guna2PictureBox3.FillColor = System.Drawing.Color.Transparent;
-            this.guna2PictureBox3.Image = global::BrgyInformationSystem.Properties.Resources.report1;
-            this.guna2PictureBox3.ImageRotate = 0F;
-            this.guna2PictureBox3.Location = new System.Drawing.Point(37, 20);
-            this.guna2PictureBox3.Name = "guna2PictureBox3";
-            this.guna2PictureBox3.Size = new System.Drawing.Size(103, 130);
-            this.guna2PictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox3.TabIndex = 6;
-            this.guna2PictureBox3.TabStop = false;
-            // 
             // guna2Panel11
             // 
             this.guna2Panel11.Controls.Add(this.guna2Panel17);
             this.guna2Panel11.Controls.Add(this.label21);
-            this.guna2Panel11.FillColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.guna2Panel11.Location = new System.Drawing.Point(288, 477);
+            this.guna2Panel11.FillColor = System.Drawing.Color.Transparent;
+            this.guna2Panel11.Location = new System.Drawing.Point(353, 492);
             this.guna2Panel11.Name = "guna2Panel11";
             this.guna2Panel11.Size = new System.Drawing.Size(1148, 38);
             this.guna2Panel11.TabIndex = 32;
@@ -324,19 +308,19 @@
             this.label21.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label21.Location = new System.Drawing.Point(5, 11);
             this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(180, 24);
+            this.label21.Size = new System.Drawing.Size(214, 24);
             this.label21.TabIndex = 5;
-            this.label21.Text = "User Management";
+            this.label21.Text = "Request Management";
             // 
             // guna2Button12
             // 
             this.guna2Button12.BorderRadius = 30;
             this.guna2Button12.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button12.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button12.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button12.ForeColor = System.Drawing.Color.White;
-            this.guna2Button12.Location = new System.Drawing.Point(411, 545);
+            this.guna2Button12.Location = new System.Drawing.Point(476, 560);
             this.guna2Button12.Name = "guna2Button12";
-            this.guna2Button12.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button12.Size = new System.Drawing.Size(106, 133);
             this.guna2Button12.TabIndex = 33;
             this.guna2Button12.Text = "Create Request";
             // 
@@ -344,11 +328,11 @@
             // 
             this.guna2Button13.BorderRadius = 30;
             this.guna2Button13.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button13.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button13.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button13.ForeColor = System.Drawing.Color.White;
-            this.guna2Button13.Location = new System.Drawing.Point(545, 545);
+            this.guna2Button13.Location = new System.Drawing.Point(610, 560);
             this.guna2Button13.Name = "guna2Button13";
-            this.guna2Button13.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button13.Size = new System.Drawing.Size(106, 133);
             this.guna2Button13.TabIndex = 34;
             this.guna2Button13.Text = "Search Request";
             // 
@@ -356,11 +340,11 @@
             // 
             this.guna2Button14.BorderRadius = 30;
             this.guna2Button14.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button14.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button14.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button14.ForeColor = System.Drawing.Color.White;
-            this.guna2Button14.Location = new System.Drawing.Point(282, 545);
+            this.guna2Button14.Location = new System.Drawing.Point(347, 560);
             this.guna2Button14.Name = "guna2Button14";
-            this.guna2Button14.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button14.Size = new System.Drawing.Size(106, 133);
             this.guna2Button14.TabIndex = 35;
             this.guna2Button14.Text = "Edit Request";
             // 
@@ -368,11 +352,11 @@
             // 
             this.guna2Button15.BorderRadius = 30;
             this.guna2Button15.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button15.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button15.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button15.ForeColor = System.Drawing.Color.White;
-            this.guna2Button15.Location = new System.Drawing.Point(1076, 545);
+            this.guna2Button15.Location = new System.Drawing.Point(1141, 560);
             this.guna2Button15.Name = "guna2Button15";
-            this.guna2Button15.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button15.Size = new System.Drawing.Size(106, 133);
             this.guna2Button15.TabIndex = 36;
             this.guna2Button15.Text = "Cancel Request";
             // 
@@ -380,11 +364,11 @@
             // 
             this.guna2Button16.BorderRadius = 30;
             this.guna2Button16.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button16.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button16.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button16.ForeColor = System.Drawing.Color.White;
-            this.guna2Button16.Location = new System.Drawing.Point(680, 545);
+            this.guna2Button16.Location = new System.Drawing.Point(745, 560);
             this.guna2Button16.Name = "guna2Button16";
-            this.guna2Button16.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button16.Size = new System.Drawing.Size(106, 133);
             this.guna2Button16.TabIndex = 37;
             this.guna2Button16.Text = "Approve Request";
             // 
@@ -392,11 +376,11 @@
             // 
             this.guna2Button17.BorderRadius = 30;
             this.guna2Button17.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button17.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button17.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button17.ForeColor = System.Drawing.Color.White;
-            this.guna2Button17.Location = new System.Drawing.Point(1330, 545);
+            this.guna2Button17.Location = new System.Drawing.Point(1395, 560);
             this.guna2Button17.Name = "guna2Button17";
-            this.guna2Button17.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button17.Size = new System.Drawing.Size(106, 133);
             this.guna2Button17.TabIndex = 38;
             this.guna2Button17.Text = "Mark Released";
             this.guna2Button17.Click += new System.EventHandler(this.guna2Button17_Click);
@@ -405,11 +389,11 @@
             // 
             this.guna2Button18.BorderRadius = 30;
             this.guna2Button18.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button18.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button18.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button18.ForeColor = System.Drawing.Color.White;
-            this.guna2Button18.Location = new System.Drawing.Point(816, 545);
+            this.guna2Button18.Location = new System.Drawing.Point(881, 560);
             this.guna2Button18.Name = "guna2Button18";
-            this.guna2Button18.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button18.Size = new System.Drawing.Size(106, 133);
             this.guna2Button18.TabIndex = 39;
             this.guna2Button18.Text = "Reject Request";
             // 
@@ -417,11 +401,11 @@
             // 
             this.guna2Button19.BorderRadius = 30;
             this.guna2Button19.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button19.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button19.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button19.ForeColor = System.Drawing.Color.White;
-            this.guna2Button19.Location = new System.Drawing.Point(948, 545);
+            this.guna2Button19.Location = new System.Drawing.Point(1013, 560);
             this.guna2Button19.Name = "guna2Button19";
-            this.guna2Button19.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button19.Size = new System.Drawing.Size(106, 133);
             this.guna2Button19.TabIndex = 40;
             this.guna2Button19.Text = "Process/Pending Request";
             // 
@@ -429,11 +413,11 @@
             // 
             this.guna2Button20.BorderRadius = 30;
             this.guna2Button20.FillColor = System.Drawing.Color.SteelBlue;
-            this.guna2Button20.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.guna2Button20.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2Button20.ForeColor = System.Drawing.Color.White;
-            this.guna2Button20.Location = new System.Drawing.Point(1202, 545);
+            this.guna2Button20.Location = new System.Drawing.Point(1267, 560);
             this.guna2Button20.Name = "guna2Button20";
-            this.guna2Button20.Size = new System.Drawing.Size(106, 134);
+            this.guna2Button20.Size = new System.Drawing.Size(106, 133);
             this.guna2Button20.TabIndex = 41;
             this.guna2Button20.Text = "Mark Ready";
             // 
@@ -457,19 +441,6 @@
             this.label19.Size = new System.Drawing.Size(438, 31);
             this.label19.TabIndex = 50;
             this.label19.Text = "Document Request Management";
-            // 
-            // guna2PictureBox2
-            // 
-            this.guna2PictureBox2.BackColor = System.Drawing.Color.Transparent;
-            this.guna2PictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.guna2PictureBox2.Image = global::BrgyInformationSystem.Properties.Resources.google_docs;
-            this.guna2PictureBox2.ImageRotate = 0F;
-            this.guna2PictureBox2.Location = new System.Drawing.Point(297, 106);
-            this.guna2PictureBox2.Name = "guna2PictureBox2";
-            this.guna2PictureBox2.Size = new System.Drawing.Size(105, 90);
-            this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox2.TabIndex = 48;
-            this.guna2PictureBox2.TabStop = false;
             // 
             // guna2Panel1
             // 
@@ -510,6 +481,46 @@
             this.guna2Separator3.Size = new System.Drawing.Size(191, 10);
             this.guna2Separator3.TabIndex = 25;
             // 
+            // guna2Separator1
+            // 
+            this.guna2Separator1.FillColor = System.Drawing.Color.Black;
+            this.guna2Separator1.Location = new System.Drawing.Point(37, 116);
+            this.guna2Separator1.Name = "guna2Separator1";
+            this.guna2Separator1.Size = new System.Drawing.Size(191, 10);
+            this.guna2Separator1.TabIndex = 23;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial Narrow", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.Black;
+            this.label2.Location = new System.Drawing.Point(77, 32);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(173, 33);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Barangay Staff";
+            // 
+            // guna2Panel2
+            // 
+            this.guna2Panel2.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.guna2Panel2.Controls.Add(this.label20);
+            this.guna2Panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.guna2Panel2.Location = new System.Drawing.Point(276, 0);
+            this.guna2Panel2.Name = "guna2Panel2";
+            this.guna2Panel2.Size = new System.Drawing.Size(1296, 85);
+            this.guna2Panel2.TabIndex = 52;
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label20.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.label20.Location = new System.Drawing.Point(7, 32);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(470, 29);
+            this.label20.TabIndex = 0;
+            this.label20.Text = "Barangay Information Management System";
+            // 
             // guna2Button23
             // 
             this.guna2Button23.BorderRadius = 15;
@@ -525,14 +536,6 @@
             this.guna2Button23.TabIndex = 24;
             this.guna2Button23.Text = "     Log out";
             this.guna2Button23.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            // 
-            // guna2Separator1
-            // 
-            this.guna2Separator1.FillColor = System.Drawing.Color.Black;
-            this.guna2Separator1.Location = new System.Drawing.Point(37, 116);
-            this.guna2Separator1.Name = "guna2Separator1";
-            this.guna2Separator1.Size = new System.Drawing.Size(191, 10);
-            this.guna2Separator1.TabIndex = 23;
             // 
             // guna2Button11
             // 
@@ -626,43 +629,40 @@
             this.guna2Button2.Text = "    Manage Residents";
             this.guna2Button2.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             // 
-            // label2
+            // guna2PictureBox2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Arial Narrow", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(77, 32);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(173, 33);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Barangay Staff";
+            this.guna2PictureBox2.BackColor = System.Drawing.Color.Transparent;
+            this.guna2PictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.guna2PictureBox2.Image = global::BrgyInformationSystem.Properties.Resources.google_docs;
+            this.guna2PictureBox2.ImageRotate = 0F;
+            this.guna2PictureBox2.Location = new System.Drawing.Point(297, 106);
+            this.guna2PictureBox2.Name = "guna2PictureBox2";
+            this.guna2PictureBox2.Size = new System.Drawing.Size(105, 90);
+            this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox2.TabIndex = 48;
+            this.guna2PictureBox2.TabStop = false;
             // 
-            // guna2Panel2
+            // guna2PictureBox3
             // 
-            this.guna2Panel2.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.guna2Panel2.Controls.Add(this.label20);
-            this.guna2Panel2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.guna2Panel2.Location = new System.Drawing.Point(276, 0);
-            this.guna2Panel2.Name = "guna2Panel2";
-            this.guna2Panel2.Size = new System.Drawing.Size(1178, 85);
-            this.guna2Panel2.TabIndex = 52;
-            // 
-            // label20
-            // 
-            this.label20.AutoSize = true;
-            this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label20.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label20.Location = new System.Drawing.Point(7, 32);
-            this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(470, 29);
-            this.label20.TabIndex = 0;
-            this.label20.Text = "Barangay Information Management System";
+            this.guna2PictureBox3.AutoRoundedCorners = true;
+            this.guna2PictureBox3.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
+            this.guna2PictureBox3.BorderRadius = 50;
+            this.guna2PictureBox3.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.guna2PictureBox3.FillColor = System.Drawing.Color.Transparent;
+            this.guna2PictureBox3.Image = global::BrgyInformationSystem.Properties.Resources.report1;
+            this.guna2PictureBox3.ImageRotate = 0F;
+            this.guna2PictureBox3.Location = new System.Drawing.Point(37, 20);
+            this.guna2PictureBox3.Name = "guna2PictureBox3";
+            this.guna2PictureBox3.Size = new System.Drawing.Size(103, 130);
+            this.guna2PictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox3.TabIndex = 6;
+            this.guna2PictureBox3.TabStop = false;
             // 
             // FrmDocumentRequestManagement
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1454, 814);
+            this.ClientSize = new System.Drawing.Size(1572, 814);
             this.Controls.Add(this.guna2Panel2);
             this.Controls.Add(this.guna2Panel1);
             this.Controls.Add(this.label19);
@@ -683,15 +683,15 @@
             this.Text = "FrmDocumentRequestManagement";
             this.guna2Panel4.ResumeLayout(false);
             this.guna2Panel4.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).EndInit();
             this.guna2Panel11.ResumeLayout(false);
             this.guna2Panel11.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).EndInit();
             this.guna2Panel1.ResumeLayout(false);
             this.guna2Panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.guna2Panel2.ResumeLayout(false);
             this.guna2Panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 

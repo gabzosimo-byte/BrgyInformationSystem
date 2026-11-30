@@ -58,37 +58,6 @@
             this.guna2Button15 = new Guna.UI2.WinForms.Guna2Button();
             this.label19 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
-            this.guna2Panel11 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Panel17 = new Guna.UI2.WinForms.Guna2Panel();
-            this.label21 = new System.Windows.Forms.Label();
-            this.guna2Panel12 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button16 = new Guna.UI2.WinForms.Guna2Button();
-            this.label23 = new System.Windows.Forms.Label();
-            this.label22 = new System.Windows.Forms.Label();
-            this.guna2Panel13 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button17 = new Guna.UI2.WinForms.Guna2Button();
-            this.label30 = new System.Windows.Forms.Label();
-            this.label24 = new System.Windows.Forms.Label();
-            this.guna2Panel14 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button18 = new Guna.UI2.WinForms.Guna2Button();
-            this.label31 = new System.Windows.Forms.Label();
-            this.label25 = new System.Windows.Forms.Label();
-            this.guna2Panel15 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button19 = new Guna.UI2.WinForms.Guna2Button();
-            this.label32 = new System.Windows.Forms.Label();
-            this.label26 = new System.Windows.Forms.Label();
-            this.guna2Panel16 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button20 = new Guna.UI2.WinForms.Guna2Button();
-            this.label33 = new System.Windows.Forms.Label();
-            this.label27 = new System.Windows.Forms.Label();
-            this.guna2Panel18 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button21 = new Guna.UI2.WinForms.Guna2Button();
-            this.label34 = new System.Windows.Forms.Label();
-            this.label28 = new System.Windows.Forms.Label();
-            this.guna2Panel19 = new Guna.UI2.WinForms.Guna2Panel();
-            this.guna2Button22 = new Guna.UI2.WinForms.Guna2Button();
-            this.label35 = new System.Windows.Forms.Label();
-            this.label29 = new System.Windows.Forms.Label();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.guna2Separator1 = new Guna.UI2.WinForms.Guna2Separator();
@@ -111,14 +80,6 @@
             this.guna2Panel7.SuspendLayout();
             this.guna2Panel9.SuspendLayout();
             this.guna2Panel10.SuspendLayout();
-            this.guna2Panel11.SuspendLayout();
-            this.guna2Panel12.SuspendLayout();
-            this.guna2Panel13.SuspendLayout();
-            this.guna2Panel14.SuspendLayout();
-            this.guna2Panel15.SuspendLayout();
-            this.guna2Panel16.SuspendLayout();
-            this.guna2Panel18.SuspendLayout();
-            this.guna2Panel19.SuspendLayout();
             this.guna2Panel1.SuspendLayout();
             this.guna2Panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
@@ -275,9 +236,9 @@
             this.guna2Panel4.Controls.Add(this.guna2Button12);
             this.guna2Panel4.Controls.Add(this.label8);
             this.guna2Panel4.Controls.Add(this.label7);
-            this.guna2Panel4.Location = new System.Drawing.Point(289, 328);
+            this.guna2Panel4.Location = new System.Drawing.Point(289, 407);
             this.guna2Panel4.Name = "guna2Panel4";
-            this.guna2Panel4.Size = new System.Drawing.Size(271, 155);
+            this.guna2Panel4.Size = new System.Drawing.Size(271, 230);
             this.guna2Panel4.TabIndex = 27;
             // 
             // guna2Button12
@@ -287,7 +248,7 @@
             this.guna2Button12.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.guna2Button12.ForeColor = System.Drawing.Color.White;
             this.guna2Button12.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button12.Location = new System.Drawing.Point(60, 104);
+            this.guna2Button12.Location = new System.Drawing.Point(60, 173);
             this.guna2Button12.Name = "guna2Button12";
             this.guna2Button12.Size = new System.Drawing.Size(168, 38);
             this.guna2Button12.TabIndex = 21;
@@ -298,11 +259,11 @@
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label8.Location = new System.Drawing.Point(2, 70);
+            this.label8.Location = new System.Drawing.Point(50, 92);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(266, 18);
+            this.label8.Size = new System.Drawing.Size(178, 36);
             this.label8.TabIndex = 20;
-            this.label8.Text = "Manage permissions and access rights";
+            this.label8.Text = "Manage permissions and \r\naccess rights";
             // 
             // label7
             // 
@@ -319,9 +280,9 @@
             this.guna2Panel7.Controls.Add(this.guna2Button13);
             this.guna2Panel7.Controls.Add(this.label13);
             this.guna2Panel7.Controls.Add(this.label14);
-            this.guna2Panel7.Location = new System.Drawing.Point(578, 328);
+            this.guna2Panel7.Location = new System.Drawing.Point(578, 407);
             this.guna2Panel7.Name = "guna2Panel7";
-            this.guna2Panel7.Size = new System.Drawing.Size(271, 155);
+            this.guna2Panel7.Size = new System.Drawing.Size(271, 230);
             this.guna2Panel7.TabIndex = 28;
             // 
             // guna2Button13
@@ -331,7 +292,7 @@
             this.guna2Button13.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.guna2Button13.ForeColor = System.Drawing.Color.White;
             this.guna2Button13.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button13.Location = new System.Drawing.Point(46, 104);
+            this.guna2Button13.Location = new System.Drawing.Point(49, 173);
             this.guna2Button13.Name = "guna2Button13";
             this.guna2Button13.Size = new System.Drawing.Size(168, 38);
             this.guna2Button13.TabIndex = 23;
@@ -342,11 +303,11 @@
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label13.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label13.Location = new System.Drawing.Point(24, 70);
+            this.label13.Location = new System.Drawing.Point(61, 92);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(221, 18);
+            this.label13.Size = new System.Drawing.Size(128, 36);
             this.label13.TabIndex = 22;
-            this.label13.Text = "View and manage staff accounts";
+            this.label13.Text = "View and manage \r\nstaff accounts";
             // 
             // label14
             // 
@@ -363,9 +324,9 @@
             this.guna2Panel9.Controls.Add(this.guna2Button14);
             this.guna2Panel9.Controls.Add(this.label17);
             this.guna2Panel9.Controls.Add(this.label18);
-            this.guna2Panel9.Location = new System.Drawing.Point(865, 328);
+            this.guna2Panel9.Location = new System.Drawing.Point(865, 407);
             this.guna2Panel9.Name = "guna2Panel9";
-            this.guna2Panel9.Size = new System.Drawing.Size(271, 155);
+            this.guna2Panel9.Size = new System.Drawing.Size(271, 230);
             this.guna2Panel9.TabIndex = 29;
             // 
             // guna2Button14
@@ -375,7 +336,7 @@
             this.guna2Button14.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.guna2Button14.ForeColor = System.Drawing.Color.White;
             this.guna2Button14.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button14.Location = new System.Drawing.Point(55, 104);
+            this.guna2Button14.Location = new System.Drawing.Point(48, 173);
             this.guna2Button14.Name = "guna2Button14";
             this.guna2Button14.Size = new System.Drawing.Size(168, 38);
             this.guna2Button14.TabIndex = 23;
@@ -386,11 +347,11 @@
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label17.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label17.Location = new System.Drawing.Point(45, 70);
+            this.label17.Location = new System.Drawing.Point(45, 92);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(178, 18);
+            this.label17.Size = new System.Drawing.Size(183, 18);
             this.label17.TabIndex = 22;
-            this.label17.Text = "Configure Systen Settings";
+            this.label17.Text = "Configure System Settings";
             // 
             // label18
             // 
@@ -407,9 +368,9 @@
             this.guna2Panel10.Controls.Add(this.guna2Button15);
             this.guna2Panel10.Controls.Add(this.label19);
             this.guna2Panel10.Controls.Add(this.label20);
-            this.guna2Panel10.Location = new System.Drawing.Point(1159, 328);
+            this.guna2Panel10.Location = new System.Drawing.Point(1159, 407);
             this.guna2Panel10.Name = "guna2Panel10";
-            this.guna2Panel10.Size = new System.Drawing.Size(271, 155);
+            this.guna2Panel10.Size = new System.Drawing.Size(271, 230);
             this.guna2Panel10.TabIndex = 30;
             // 
             // guna2Button15
@@ -419,7 +380,7 @@
             this.guna2Button15.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.guna2Button15.ForeColor = System.Drawing.Color.White;
             this.guna2Button15.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button15.Location = new System.Drawing.Point(52, 104);
+            this.guna2Button15.Location = new System.Drawing.Point(53, 173);
             this.guna2Button15.Name = "guna2Button15";
             this.guna2Button15.Size = new System.Drawing.Size(168, 38);
             this.guna2Button15.TabIndex = 23;
@@ -430,7 +391,7 @@
             this.label19.AutoSize = true;
             this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label19.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label19.Location = new System.Drawing.Point(38, 79);
+            this.label19.Location = new System.Drawing.Point(38, 92);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(192, 18);
             this.label19.TabIndex = 22;
@@ -445,329 +406,6 @@
             this.label20.Size = new System.Drawing.Size(126, 24);
             this.label20.TabIndex = 21;
             this.label20.Text = "Activity Logs";
-            // 
-            // guna2Panel11
-            // 
-            this.guna2Panel11.Controls.Add(this.guna2Panel17);
-            this.guna2Panel11.Controls.Add(this.label21);
-            this.guna2Panel11.Location = new System.Drawing.Point(289, 521);
-            this.guna2Panel11.Name = "guna2Panel11";
-            this.guna2Panel11.Size = new System.Drawing.Size(1143, 38);
-            this.guna2Panel11.TabIndex = 31;
-            // 
-            // guna2Panel17
-            // 
-            this.guna2Panel17.Location = new System.Drawing.Point(730, 44);
-            this.guna2Panel17.Name = "guna2Panel17";
-            this.guna2Panel17.Size = new System.Drawing.Size(140, 221);
-            this.guna2Panel17.TabIndex = 33;
-            // 
-            // label21
-            // 
-            this.label21.AutoSize = true;
-            this.label21.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label21.Location = new System.Drawing.Point(5, 11);
-            this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(180, 24);
-            this.label21.TabIndex = 5;
-            this.label21.Text = "User Management";
-            // 
-            // guna2Panel12
-            // 
-            this.guna2Panel12.Controls.Add(this.guna2Button16);
-            this.guna2Panel12.Controls.Add(this.label23);
-            this.guna2Panel12.Controls.Add(this.label22);
-            this.guna2Panel12.Location = new System.Drawing.Point(289, 568);
-            this.guna2Panel12.Name = "guna2Panel12";
-            this.guna2Panel12.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel12.TabIndex = 32;
-            // 
-            // guna2Button16
-            // 
-            this.guna2Button16.BorderRadius = 20;
-            this.guna2Button16.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button16.ForeColor = System.Drawing.Color.White;
-            this.guna2Button16.Location = new System.Drawing.Point(13, 134);
-            this.guna2Button16.Name = "guna2Button16";
-            this.guna2Button16.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button16.TabIndex = 22;
-            this.guna2Button16.Text = "Add User";
-            // 
-            // label23
-            // 
-            this.label23.AutoSize = true;
-            this.label23.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label23.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label23.Location = new System.Drawing.Point(10, 87);
-            this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(128, 18);
-            this.label23.TabIndex = 21;
-            this.label23.Text = "Create a new user";
-            // 
-            // label22
-            // 
-            this.label22.AutoSize = true;
-            this.label22.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label22.Location = new System.Drawing.Point(28, 69);
-            this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(77, 18);
-            this.label22.TabIndex = 20;
-            this.label22.Text = "Add User";
-            // 
-            // guna2Panel13
-            // 
-            this.guna2Panel13.Controls.Add(this.guna2Button17);
-            this.guna2Panel13.Controls.Add(this.label30);
-            this.guna2Panel13.Controls.Add(this.label24);
-            this.guna2Panel13.Location = new System.Drawing.Point(450, 568);
-            this.guna2Panel13.Name = "guna2Panel13";
-            this.guna2Panel13.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel13.TabIndex = 33;
-            // 
-            // guna2Button17
-            // 
-            this.guna2Button17.BorderRadius = 20;
-            this.guna2Button17.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button17.ForeColor = System.Drawing.Color.White;
-            this.guna2Button17.Location = new System.Drawing.Point(13, 134);
-            this.guna2Button17.Name = "guna2Button17";
-            this.guna2Button17.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button17.TabIndex = 23;
-            this.guna2Button17.Text = "Edit User";
-            // 
-            // label30
-            // 
-            this.label30.AutoSize = true;
-            this.label30.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label30.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label30.Location = new System.Drawing.Point(4, 87);
-            this.label30.Name = "label30";
-            this.label30.Size = new System.Drawing.Size(134, 18);
-            this.label30.TabIndex = 22;
-            this.label30.Text = "Update user details";
-            // 
-            // label24
-            // 
-            this.label24.AutoSize = true;
-            this.label24.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label24.Location = new System.Drawing.Point(29, 69);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(78, 18);
-            this.label24.TabIndex = 21;
-            this.label24.Text = "Edit User";
-            // 
-            // guna2Panel14
-            // 
-            this.guna2Panel14.Controls.Add(this.guna2Button18);
-            this.guna2Panel14.Controls.Add(this.label31);
-            this.guna2Panel14.Controls.Add(this.label25);
-            this.guna2Panel14.Location = new System.Drawing.Point(615, 568);
-            this.guna2Panel14.Name = "guna2Panel14";
-            this.guna2Panel14.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel14.TabIndex = 33;
-            // 
-            // guna2Button18
-            // 
-            this.guna2Button18.BorderRadius = 20;
-            this.guna2Button18.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button18.ForeColor = System.Drawing.Color.White;
-            this.guna2Button18.Location = new System.Drawing.Point(9, 134);
-            this.guna2Button18.Name = "guna2Button18";
-            this.guna2Button18.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button18.TabIndex = 23;
-            this.guna2Button18.Text = "View User";
-            // 
-            // label31
-            // 
-            this.label31.AutoSize = true;
-            this.label31.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label31.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label31.Location = new System.Drawing.Point(30, 87);
-            this.label31.Name = "label31";
-            this.label31.Size = new System.Drawing.Size(82, 36);
-            this.label31.TabIndex = 22;
-            this.label31.Text = "View user\r\ninformation\r\n";
-            // 
-            // label25
-            // 
-            this.label25.AutoSize = true;
-            this.label25.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label25.Location = new System.Drawing.Point(30, 69);
-            this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(84, 18);
-            this.label25.TabIndex = 21;
-            this.label25.Text = "View User";
-            // 
-            // guna2Panel15
-            // 
-            this.guna2Panel15.Controls.Add(this.guna2Button19);
-            this.guna2Panel15.Controls.Add(this.label32);
-            this.guna2Panel15.Controls.Add(this.label26);
-            this.guna2Panel15.Location = new System.Drawing.Point(790, 568);
-            this.guna2Panel15.Name = "guna2Panel15";
-            this.guna2Panel15.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel15.TabIndex = 34;
-            // 
-            // guna2Button19
-            // 
-            this.guna2Button19.BorderRadius = 20;
-            this.guna2Button19.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button19.ForeColor = System.Drawing.Color.White;
-            this.guna2Button19.Location = new System.Drawing.Point(15, 134);
-            this.guna2Button19.Name = "guna2Button19";
-            this.guna2Button19.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button19.TabIndex = 24;
-            this.guna2Button19.Text = "Activate/\r\nDeactivate";
-            // 
-            // label32
-            // 
-            this.label32.AutoSize = true;
-            this.label32.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label32.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label32.Location = new System.Drawing.Point(10, 87);
-            this.label32.Name = "label32";
-            this.label32.Size = new System.Drawing.Size(121, 36);
-            this.label32.TabIndex = 22;
-            this.label32.Text = "Enable or disable\r\naccounts\r\n";
-            // 
-            // label26
-            // 
-            this.label26.AutoSize = true;
-            this.label26.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label26.Location = new System.Drawing.Point(27, 52);
-            this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(87, 72);
-            this.label26.TabIndex = 21;
-            this.label26.Text = "Activate/\r\nDeactivate\r\n\r\n\r\n";
-            this.label26.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.label26.Click += new System.EventHandler(this.label26_Click);
-            // 
-            // guna2Panel16
-            // 
-            this.guna2Panel16.Controls.Add(this.guna2Button20);
-            this.guna2Panel16.Controls.Add(this.label33);
-            this.guna2Panel16.Controls.Add(this.label27);
-            this.guna2Panel16.Location = new System.Drawing.Point(959, 568);
-            this.guna2Panel16.Name = "guna2Panel16";
-            this.guna2Panel16.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel16.TabIndex = 35;
-            // 
-            // guna2Button20
-            // 
-            this.guna2Button20.BorderRadius = 20;
-            this.guna2Button20.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button20.ForeColor = System.Drawing.Color.White;
-            this.guna2Button20.Location = new System.Drawing.Point(13, 134);
-            this.guna2Button20.Name = "guna2Button20";
-            this.guna2Button20.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button20.TabIndex = 24;
-            this.guna2Button20.Text = "Change/Reset";
-            // 
-            // label33
-            // 
-            this.label33.AutoSize = true;
-            this.label33.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label33.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label33.Location = new System.Drawing.Point(4, 88);
-            this.label33.Name = "label33";
-            this.label33.Size = new System.Drawing.Size(134, 36);
-            this.label33.TabIndex = 23;
-            this.label33.Text = "Change password\r\nor reset credentials\r\n";
-            // 
-            // label27
-            // 
-            this.label27.AutoSize = true;
-            this.label27.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label27.Location = new System.Drawing.Point(31, 44);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(76, 40);
-            this.label27.TabIndex = 22;
-            this.label27.Text = "Change/\r\nReset\r\n";
-            this.label27.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // guna2Panel18
-            // 
-            this.guna2Panel18.Controls.Add(this.guna2Button21);
-            this.guna2Panel18.Controls.Add(this.label34);
-            this.guna2Panel18.Controls.Add(this.label28);
-            this.guna2Panel18.Location = new System.Drawing.Point(1127, 568);
-            this.guna2Panel18.Name = "guna2Panel18";
-            this.guna2Panel18.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel18.TabIndex = 36;
-            // 
-            // guna2Button21
-            // 
-            this.guna2Button21.BorderRadius = 20;
-            this.guna2Button21.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button21.ForeColor = System.Drawing.Color.White;
-            this.guna2Button21.Location = new System.Drawing.Point(13, 134);
-            this.guna2Button21.Name = "guna2Button21";
-            this.guna2Button21.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button21.TabIndex = 24;
-            this.guna2Button21.Text = "Assign ";
-            // 
-            // label34
-            // 
-            this.label34.AutoSize = true;
-            this.label34.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label34.Location = new System.Drawing.Point(10, 98);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(129, 18);
-            this.label34.TabIndex = 22;
-            this.label34.Text = "Give a role to user";
-            // 
-            // label28
-            // 
-            this.label28.AutoSize = true;
-            this.label28.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label28.Location = new System.Drawing.Point(18, 78);
-            this.label28.Name = "label28";
-            this.label28.Size = new System.Drawing.Size(105, 20);
-            this.label28.TabIndex = 21;
-            this.label28.Text = "Assign Role";
-            // 
-            // guna2Panel19
-            // 
-            this.guna2Panel19.Controls.Add(this.guna2Button22);
-            this.guna2Panel19.Controls.Add(this.label35);
-            this.guna2Panel19.Controls.Add(this.label29);
-            this.guna2Panel19.Location = new System.Drawing.Point(1289, 568);
-            this.guna2Panel19.Name = "guna2Panel19";
-            this.guna2Panel19.Size = new System.Drawing.Size(141, 185);
-            this.guna2Panel19.TabIndex = 37;
-            // 
-            // guna2Button22
-            // 
-            this.guna2Button22.BorderRadius = 20;
-            this.guna2Button22.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2Button22.ForeColor = System.Drawing.Color.White;
-            this.guna2Button22.Location = new System.Drawing.Point(12, 134);
-            this.guna2Button22.Name = "guna2Button22";
-            this.guna2Button22.Size = new System.Drawing.Size(116, 39);
-            this.guna2Button22.TabIndex = 24;
-            this.guna2Button22.Text = "Search";
-            // 
-            // label35
-            // 
-            this.label35.AutoSize = true;
-            this.label35.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.label35.Location = new System.Drawing.Point(29, 98);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(85, 18);
-            this.label35.TabIndex = 22;
-            this.label35.Text = "Find a user ";
-            // 
-            // label29
-            // 
-            this.label29.AutoSize = true;
-            this.label29.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label29.Location = new System.Drawing.Point(19, 78);
-            this.label29.Name = "label29";
-            this.label29.Size = new System.Drawing.Size(109, 20);
-            this.label29.TabIndex = 21;
-            this.label29.Text = "Search User";
             // 
             // guna2Panel1
             // 
@@ -956,14 +594,6 @@
             this.ClientSize = new System.Drawing.Size(1493, 816);
             this.Controls.Add(this.guna2Panel2);
             this.Controls.Add(this.guna2Panel1);
-            this.Controls.Add(this.guna2Panel19);
-            this.Controls.Add(this.guna2Panel18);
-            this.Controls.Add(this.guna2Panel16);
-            this.Controls.Add(this.guna2Panel15);
-            this.Controls.Add(this.guna2Panel14);
-            this.Controls.Add(this.guna2Panel13);
-            this.Controls.Add(this.guna2Panel12);
-            this.Controls.Add(this.guna2Panel11);
             this.Controls.Add(this.guna2Panel10);
             this.Controls.Add(this.guna2Panel9);
             this.Controls.Add(this.guna2Panel7);
@@ -994,22 +624,6 @@
             this.guna2Panel9.PerformLayout();
             this.guna2Panel10.ResumeLayout(false);
             this.guna2Panel10.PerformLayout();
-            this.guna2Panel11.ResumeLayout(false);
-            this.guna2Panel11.PerformLayout();
-            this.guna2Panel12.ResumeLayout(false);
-            this.guna2Panel12.PerformLayout();
-            this.guna2Panel13.ResumeLayout(false);
-            this.guna2Panel13.PerformLayout();
-            this.guna2Panel14.ResumeLayout(false);
-            this.guna2Panel14.PerformLayout();
-            this.guna2Panel15.ResumeLayout(false);
-            this.guna2Panel15.PerformLayout();
-            this.guna2Panel16.ResumeLayout(false);
-            this.guna2Panel16.PerformLayout();
-            this.guna2Panel18.ResumeLayout(false);
-            this.guna2Panel18.PerformLayout();
-            this.guna2Panel19.ResumeLayout(false);
-            this.guna2Panel19.PerformLayout();
             this.guna2Panel1.ResumeLayout(false);
             this.guna2Panel1.PerformLayout();
             this.guna2Panel2.ResumeLayout(false);
@@ -1053,37 +667,6 @@
         private Guna.UI2.WinForms.Guna2Button guna2Button13;
         private Guna.UI2.WinForms.Guna2Button guna2Button14;
         private Guna.UI2.WinForms.Guna2Button guna2Button15;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel11;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel17;
-        private System.Windows.Forms.Label label21;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel12;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel13;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel14;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel15;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel16;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel18;
-        private System.Windows.Forms.Label label23;
-        private System.Windows.Forms.Label label22;
-        private System.Windows.Forms.Label label24;
-        private System.Windows.Forms.Label label25;
-        private System.Windows.Forms.Label label26;
-        private System.Windows.Forms.Label label27;
-        private System.Windows.Forms.Label label28;
-        private Guna.UI2.WinForms.Guna2Panel guna2Panel19;
-        private System.Windows.Forms.Label label29;
-        private System.Windows.Forms.Label label30;
-        private System.Windows.Forms.Label label31;
-        private System.Windows.Forms.Label label32;
-        private System.Windows.Forms.Label label33;
-        private System.Windows.Forms.Label label34;
-        private System.Windows.Forms.Label label35;
-        private Guna.UI2.WinForms.Guna2Button guna2Button16;
-        private Guna.UI2.WinForms.Guna2Button guna2Button17;
-        private Guna.UI2.WinForms.Guna2Button guna2Button18;
-        private Guna.UI2.WinForms.Guna2Button guna2Button19;
-        private Guna.UI2.WinForms.Guna2Button guna2Button20;
-        private Guna.UI2.WinForms.Guna2Button guna2Button21;
-        private Guna.UI2.WinForms.Guna2Button guna2Button22;
         private Guna.UI2.WinForms.Guna2Panel guna2Panel1;
         private System.Windows.Forms.Label label1;
         private Guna.UI2.WinForms.Guna2Button guna2Button23;

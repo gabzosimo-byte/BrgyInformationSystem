@@ -56,6 +56,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Add.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add.Designer.cs">
+      <DependentUpon>Add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddCsOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCsOutput.Designer.cs">
+      <DependentUpon>AddCsOutput.cs</DependentUpon>
+    </Compile>
     <Compile Include="ApproveRequestForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -92,6 +104,18 @@
     <Compile Include="CertificateScholarship.Designer.cs">
       <DependentUpon>CertificateScholarship.cs</DependentUpon>
     </Compile>
+    <Compile Include="ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePassword.Designer.cs">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Changepasswordcsoutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Changepasswordcsoutput.Designer.cs">
+      <DependentUpon>Changepasswordcsoutput.cs</DependentUpon>
+    </Compile>
     <Compile Include="CreateRequestForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -103,6 +127,24 @@
     </Compile>
     <Compile Include="CreateResidentAccountForm.Designer.cs">
       <DependentUpon>CreateResidentAccountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DocumentReports.Designer.cs">
+      <DependentUpon>DocumentReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Edit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Edit.Designer.cs">
+      <DependentUpon>Edit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditCsOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditCsOutput.Designer.cs">
+      <DependentUpon>EditCsOutput.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -206,6 +248,24 @@
     <Compile Include="Form9.Designer.cs">
       <DependentUpon>Form9.cs</DependentUpon>
     </Compile>
+    <Compile Include="HouseholdReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HouseholdReports.Designer.cs">
+      <DependentUpon>HouseholdReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Logout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logout.Designer.cs">
+      <DependentUpon>Logout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManageStaffAccounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManageStaffAccounts.Designer.cs">
+      <DependentUpon>ManageStaffAccounts.cs</DependentUpon>
+    </Compile>
     <Compile Include="MarkReadyForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -244,12 +304,30 @@
     <Compile Include="residentProfileForm.Designer.cs">
       <DependentUpon>residentProfileForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="ResidentsReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResidentsReport.Designer.cs">
+      <DependentUpon>ResidentsReport.cs</DependentUpon>
+    </Compile>
     <Compile Include="SearchRequestForm.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="SearchRequestForm.Designer.cs">
       <DependentUpon>SearchRequestForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="SystemAccess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemAccess.Designer.cs">
+      <DependentUpon>SystemAccess.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Add.resx">
+      <DependentUpon>Add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddCsOutput.resx">
+      <DependentUpon>AddCsOutput.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ApproveRequestForm.resx">
       <DependentUpon>ApproveRequestForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -268,11 +346,26 @@
     <EmbeddedResource Include="CertificateScholarship.resx">
       <DependentUpon>CertificateScholarship.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ChangePassword.resx">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Changepasswordcsoutput.resx">
+      <DependentUpon>Changepasswordcsoutput.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="CreateRequestForm.resx">
       <DependentUpon>CreateRequestForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="CreateResidentAccountForm.resx">
       <DependentUpon>CreateResidentAccountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DocumentReports.resx">
+      <DependentUpon>DocumentReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Edit.resx">
+      <DependentUpon>Edit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditCsOutput.resx">
+      <DependentUpon>EditCsOutput.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
@@ -325,6 +418,15 @@
     <EmbeddedResource Include="Form9.resx">
       <DependentUpon>Form9.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="HouseholdReports.resx">
+      <DependentUpon>HouseholdReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logout.resx">
+      <DependentUpon>Logout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManageStaffAccounts.resx">
+      <DependentUpon>ManageStaffAccounts.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MarkReadyForm.resx">
       <DependentUpon>MarkReadyForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -353,8 +455,14 @@
     <EmbeddedResource Include="residentProfileForm.resx">
       <DependentUpon>residentProfileForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ResidentsReport.resx">
+      <DependentUpon>ResidentsReport.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="SearchRequestForm.resx">
       <DependentUpon>SearchRequestForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemAccess.resx">
+      <DependentUpon>SystemAccess.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -542,6 +650,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\accept.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exclamation.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
