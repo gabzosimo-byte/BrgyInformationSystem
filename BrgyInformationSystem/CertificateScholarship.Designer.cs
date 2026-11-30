@@ -31,6 +31,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CertificateScholarship));
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.pnlBorder = new Guna.UI2.WinForms.Guna2Panel();
+            this.txtBoxNum = new System.Windows.Forms.TextBox();
             this.txtBoxDateIssue = new System.Windows.Forms.TextBox();
             this.label19 = new System.Windows.Forms.Label();
             this.label18 = new System.Windows.Forms.Label();
@@ -64,7 +65,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.guna2HtmlLabel1 = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.txtBoxNum = new System.Windows.Forms.TextBox();
+            this.btnPrint = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Panel1.SuspendLayout();
             this.pnlBorder.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox3)).BeginInit();
@@ -123,6 +124,17 @@
             this.pnlBorder.Name = "pnlBorder";
             this.pnlBorder.Size = new System.Drawing.Size(676, 736);
             this.pnlBorder.TabIndex = 0;
+            // 
+            // txtBoxNum
+            // 
+            this.txtBoxNum.BackColor = System.Drawing.Color.White;
+            this.txtBoxNum.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtBoxNum.Font = new System.Drawing.Font("Times New Roman", 11.25F);
+            this.txtBoxNum.Location = new System.Drawing.Point(193, 609);
+            this.txtBoxNum.Name = "txtBoxNum";
+            this.txtBoxNum.Size = new System.Drawing.Size(14, 18);
+            this.txtBoxNum.TabIndex = 38;
+            this.txtBoxNum.Text = "__________________";
             // 
             // txtBoxDateIssue
             // 
@@ -474,16 +486,20 @@
             this.guna2HtmlLabel1.Text = "REPUBLIC OF THE PHILIPPINES";
             this.guna2HtmlLabel1.TextAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // txtBoxNum
+            // btnPrint
             // 
-            this.txtBoxNum.BackColor = System.Drawing.Color.White;
-            this.txtBoxNum.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtBoxNum.Font = new System.Drawing.Font("Times New Roman", 11.25F);
-            this.txtBoxNum.Location = new System.Drawing.Point(193, 609);
-            this.txtBoxNum.Name = "txtBoxNum";
-            this.txtBoxNum.Size = new System.Drawing.Size(14, 18);
-            this.txtBoxNum.TabIndex = 38;
-            this.txtBoxNum.Text = "__________________";
+            this.btnPrint.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnPrint.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnPrint.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnPrint.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnPrint.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.btnPrint.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnPrint.ForeColor = System.Drawing.Color.White;
+            this.btnPrint.Location = new System.Drawing.Point(1022, 750);
+            this.btnPrint.Name = "btnPrint";
+            this.btnPrint.Size = new System.Drawing.Size(150, 40);
+            this.btnPrint.TabIndex = 2;
+            this.btnPrint.Text = "PRINT";
             // 
             // CertificateScholarship
             // 
@@ -491,6 +507,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightGray;
             this.ClientSize = new System.Drawing.Size(1184, 811);
+            this.Controls.Add(this.btnPrint);
             this.Controls.Add(this.guna2Panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Location = new System.Drawing.Point(250, 30);
@@ -543,5 +560,6 @@
         private System.Windows.Forms.TextBox txtBarangay;
         private System.Windows.Forms.TextBox txtBoxDateIssue;
         private System.Windows.Forms.TextBox txtBoxNum;
+        private Guna.UI2.WinForms.Guna2Button btnPrint;
     }
 }

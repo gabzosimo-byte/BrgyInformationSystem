@@ -35,6 +35,9 @@
             this.lblTitle = new System.Windows.Forms.Label();
             this.lblDescription = new System.Windows.Forms.Label();
             this.pnlResidentInfo = new System.Windows.Forms.Panel();
+            this.txtBoxAddress = new System.Windows.Forms.TextBox();
+            this.txtBoxResidentName = new System.Windows.Forms.TextBox();
+            this.txtBoxResidentID = new System.Windows.Forms.TextBox();
             this.lblResidentInfo = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -42,16 +45,13 @@
             this.label4 = new System.Windows.Forms.Label();
             this.cmbDocumentType = new System.Windows.Forms.ComboBox();
             this.pnlRequestDetails = new System.Windows.Forms.Panel();
-            this.lblRequestDetails = new System.Windows.Forms.Label();
-            this.pnlRequestHeader = new System.Windows.Forms.Panel();
-            this.label5 = new System.Windows.Forms.Label();
-            this.txtPurpose = new System.Windows.Forms.TextBox();
             this.lblInstruction = new System.Windows.Forms.Label();
+            this.txtPurpose = new System.Windows.Forms.TextBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.pnlRequestHeader = new System.Windows.Forms.Panel();
+            this.lblRequestDetails = new System.Windows.Forms.Label();
             this.btnSubmit = new System.Windows.Forms.Button();
             this.btnCancel = new System.Windows.Forms.Button();
-            this.txtBoxResidentID = new System.Windows.Forms.TextBox();
-            this.txtBoxResidentName = new System.Windows.Forms.TextBox();
-            this.txtBoxAddress = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
             this.pnlResidentInfo.SuspendLayout();
             this.pnlRequestDetails.SuspendLayout();
@@ -121,6 +121,39 @@
             this.pnlResidentInfo.Name = "pnlResidentInfo";
             this.pnlResidentInfo.Size = new System.Drawing.Size(850, 120);
             this.pnlResidentInfo.TabIndex = 6;
+            // 
+            // txtBoxAddress
+            // 
+            this.txtBoxAddress.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
+            this.txtBoxAddress.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtBoxAddress.Font = new System.Drawing.Font("Times New Roman", 12.75F);
+            this.txtBoxAddress.Location = new System.Drawing.Point(618, 81);
+            this.txtBoxAddress.Name = "txtBoxAddress";
+            this.txtBoxAddress.Size = new System.Drawing.Size(173, 20);
+            this.txtBoxAddress.TabIndex = 28;
+            this.txtBoxAddress.Text = "-";
+            // 
+            // txtBoxResidentName
+            // 
+            this.txtBoxResidentName.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
+            this.txtBoxResidentName.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtBoxResidentName.Font = new System.Drawing.Font("Times New Roman", 12.75F);
+            this.txtBoxResidentName.Location = new System.Drawing.Point(328, 81);
+            this.txtBoxResidentName.Name = "txtBoxResidentName";
+            this.txtBoxResidentName.Size = new System.Drawing.Size(102, 20);
+            this.txtBoxResidentName.TabIndex = 27;
+            this.txtBoxResidentName.Text = "-";
+            // 
+            // txtBoxResidentID
+            // 
+            this.txtBoxResidentID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
+            this.txtBoxResidentID.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtBoxResidentID.Font = new System.Drawing.Font("Times New Roman", 12.75F);
+            this.txtBoxResidentID.Location = new System.Drawing.Point(38, 80);
+            this.txtBoxResidentID.Name = "txtBoxResidentID";
+            this.txtBoxResidentID.Size = new System.Drawing.Size(80, 20);
+            this.txtBoxResidentID.TabIndex = 26;
+            this.txtBoxResidentID.Text = "-";
             // 
             // lblResidentInfo
             // 
@@ -204,25 +237,25 @@
             this.pnlRequestDetails.Size = new System.Drawing.Size(850, 210);
             this.pnlRequestDetails.TabIndex = 16;
             // 
-            // lblRequestDetails
+            // lblInstruction
             // 
-            this.lblRequestDetails.AutoSize = true;
-            this.lblRequestDetails.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRequestDetails.ForeColor = System.Drawing.Color.White;
-            this.lblRequestDetails.Location = new System.Drawing.Point(50, 12);
-            this.lblRequestDetails.Name = "lblRequestDetails";
-            this.lblRequestDetails.Size = new System.Drawing.Size(163, 30);
-            this.lblRequestDetails.TabIndex = 0;
-            this.lblRequestDetails.Text = "Request Details";
+            this.lblInstruction.AutoSize = true;
+            this.lblInstruction.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInstruction.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(80)))), ((int)(((byte)(120)))));
+            this.lblInstruction.Location = new System.Drawing.Point(41, 155);
+            this.lblInstruction.Name = "lblInstruction";
+            this.lblInstruction.Size = new System.Drawing.Size(256, 15);
+            this.lblInstruction.TabIndex = 17;
+            this.lblInstruction.Text = "Please provide a clear purpose for your request.";
             // 
-            // pnlRequestHeader
+            // txtPurpose
             // 
-            this.pnlRequestHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(65)))), ((int)(((byte)(115)))));
-            this.pnlRequestHeader.Controls.Add(this.lblRequestDetails);
-            this.pnlRequestHeader.Location = new System.Drawing.Point(0, 0);
-            this.pnlRequestHeader.Name = "pnlRequestHeader";
-            this.pnlRequestHeader.Size = new System.Drawing.Size(850, 55);
-            this.pnlRequestHeader.TabIndex = 1;
+            this.txtPurpose.ForeColor = System.Drawing.SystemColors.MenuHighlight;
+            this.txtPurpose.Location = new System.Drawing.Point(200, 75);
+            this.txtPurpose.Multiline = true;
+            this.txtPurpose.Name = "txtPurpose";
+            this.txtPurpose.Size = new System.Drawing.Size(570, 70);
+            this.txtPurpose.TabIndex = 2;
             // 
             // label5
             // 
@@ -235,25 +268,25 @@
             this.label5.TabIndex = 1;
             this.label5.Text = "Purpose:";
             // 
-            // txtPurpose
+            // pnlRequestHeader
             // 
-            this.txtPurpose.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.txtPurpose.Location = new System.Drawing.Point(200, 75);
-            this.txtPurpose.Multiline = true;
-            this.txtPurpose.Name = "txtPurpose";
-            this.txtPurpose.Size = new System.Drawing.Size(570, 70);
-            this.txtPurpose.TabIndex = 2;
+            this.pnlRequestHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(65)))), ((int)(((byte)(115)))));
+            this.pnlRequestHeader.Controls.Add(this.lblRequestDetails);
+            this.pnlRequestHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlRequestHeader.Name = "pnlRequestHeader";
+            this.pnlRequestHeader.Size = new System.Drawing.Size(850, 55);
+            this.pnlRequestHeader.TabIndex = 1;
             // 
-            // lblInstruction
+            // lblRequestDetails
             // 
-            this.lblInstruction.AutoSize = true;
-            this.lblInstruction.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInstruction.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(80)))), ((int)(((byte)(120)))));
-            this.lblInstruction.Location = new System.Drawing.Point(41, 155);
-            this.lblInstruction.Name = "lblInstruction";
-            this.lblInstruction.Size = new System.Drawing.Size(256, 15);
-            this.lblInstruction.TabIndex = 17;
-            this.lblInstruction.Text = "Please provide a clear purpose for your request.";
+            this.lblRequestDetails.AutoSize = true;
+            this.lblRequestDetails.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRequestDetails.ForeColor = System.Drawing.Color.White;
+            this.lblRequestDetails.Location = new System.Drawing.Point(50, 12);
+            this.lblRequestDetails.Name = "lblRequestDetails";
+            this.lblRequestDetails.Size = new System.Drawing.Size(163, 30);
+            this.lblRequestDetails.TabIndex = 0;
+            this.lblRequestDetails.Text = "Request Details";
             // 
             // btnSubmit
             // 
@@ -282,39 +315,6 @@
             this.btnCancel.TabIndex = 18;
             this.btnCancel.Text = "Cancel";
             this.btnCancel.UseVisualStyleBackColor = false;
-            // 
-            // txtBoxResidentID
-            // 
-            this.txtBoxResidentID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.txtBoxResidentID.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtBoxResidentID.Font = new System.Drawing.Font("Times New Roman", 12.75F);
-            this.txtBoxResidentID.Location = new System.Drawing.Point(38, 80);
-            this.txtBoxResidentID.Name = "txtBoxResidentID";
-            this.txtBoxResidentID.Size = new System.Drawing.Size(80, 20);
-            this.txtBoxResidentID.TabIndex = 26;
-            this.txtBoxResidentID.Text = "-";
-            // 
-            // txtBoxResidentName
-            // 
-            this.txtBoxResidentName.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.txtBoxResidentName.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtBoxResidentName.Font = new System.Drawing.Font("Times New Roman", 12.75F);
-            this.txtBoxResidentName.Location = new System.Drawing.Point(328, 81);
-            this.txtBoxResidentName.Name = "txtBoxResidentName";
-            this.txtBoxResidentName.Size = new System.Drawing.Size(102, 20);
-            this.txtBoxResidentName.TabIndex = 27;
-            this.txtBoxResidentName.Text = "-";
-            // 
-            // txtBoxAddress
-            // 
-            this.txtBoxAddress.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.txtBoxAddress.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtBoxAddress.Font = new System.Drawing.Font("Times New Roman", 12.75F);
-            this.txtBoxAddress.Location = new System.Drawing.Point(618, 81);
-            this.txtBoxAddress.Name = "txtBoxAddress";
-            this.txtBoxAddress.Size = new System.Drawing.Size(173, 20);
-            this.txtBoxAddress.TabIndex = 28;
-            this.txtBoxAddress.Text = "-";
             // 
             // CreateRequestForm
             // 
