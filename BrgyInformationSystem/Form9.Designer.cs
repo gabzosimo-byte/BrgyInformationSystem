@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class FrmDocumentRequestManagement
     {
@@ -631,7 +631,7 @@
             this.cmbSearchBy.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbSearchBy.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbSearchBy.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbSearchBy.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.cmbSearchBy.ForeColor = System.Drawing.Color.Black;
             this.cmbSearchBy.ItemHeight = 30;
             this.cmbSearchBy.Items.AddRange(new object[] {
             "Request ID",
@@ -701,8 +701,9 @@
             this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtSearch.Location = new System.Drawing.Point(114, 6);
+            this.txtSearch.ForeColor = System.Drawing.Color.Black;
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.PlaceholderForeColor = System.Drawing.Color.Gray;
+            this.txtSearch.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtSearch.PlaceholderText = "Enter Request ID or Resident Name";
             this.txtSearch.SelectedText = "";
             this.txtSearch.Size = new System.Drawing.Size(400, 31);

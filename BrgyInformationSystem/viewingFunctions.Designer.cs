@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class viewingFunctions
     {
@@ -499,8 +499,9 @@
             this.txtReleaseNotes.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtReleaseNotes.Location = new System.Drawing.Point(6, 43);
             this.txtReleaseNotes.Multiline = true;
+            this.txtReleaseNotes.ForeColor = System.Drawing.Color.Black;
             this.txtReleaseNotes.Name = "txtReleaseNotes";
-            this.txtReleaseNotes.PlaceholderForeColor = System.Drawing.Color.Gray;
+            this.txtReleaseNotes.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtReleaseNotes.PlaceholderText = "Enter release notes (optional)";
             this.txtReleaseNotes.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.txtReleaseNotes.SelectedText = "";
@@ -519,8 +520,9 @@
             this.txtReleasedTo.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtReleasedTo.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtReleasedTo.Location = new System.Drawing.Point(92, 3);
+            this.txtReleasedTo.ForeColor = System.Drawing.Color.Black;
             this.txtReleasedTo.Name = "txtReleasedTo";
-            this.txtReleasedTo.PlaceholderForeColor = System.Drawing.Color.Gray;
+            this.txtReleasedTo.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtReleasedTo.PlaceholderText = "Enter recipient name";
             this.txtReleasedTo.SelectedText = "";
             this.txtReleasedTo.Size = new System.Drawing.Size(301, 15);
@@ -568,8 +570,9 @@
             this.txtCompletionNotes.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtCompletionNotes.Location = new System.Drawing.Point(18, 22);
             this.txtCompletionNotes.Multiline = true;
+            this.txtCompletionNotes.ForeColor = System.Drawing.Color.Black;
             this.txtCompletionNotes.Name = "txtCompletionNotes";
-            this.txtCompletionNotes.PlaceholderForeColor = System.Drawing.Color.Gray;
+            this.txtCompletionNotes.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtCompletionNotes.PlaceholderText = "Enter completion notes (optional)";
             this.txtCompletionNotes.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.txtCompletionNotes.SelectedText = "";
@@ -595,13 +598,15 @@
             this.txtProcessingNotes.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.txtProcessingNotes.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.txtProcessingNotes.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtProcessingNotes.Font = new System.Drawing.Font("Webdings", 8.25F);
+            this.txtProcessingNotes.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtProcessingNotes.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtProcessingNotes.Location = new System.Drawing.Point(12, 11);
             this.txtProcessingNotes.Margin = new System.Windows.Forms.Padding(5, 3, 5, 3);
             this.txtProcessingNotes.Multiline = true;
+            this.txtProcessingNotes.ForeColor = System.Drawing.Color.Black;
             this.txtProcessingNotes.Name = "txtProcessingNotes";
-            this.txtProcessingNotes.PlaceholderText = "";
+            this.txtProcessingNotes.PlaceholderForeColor = System.Drawing.Color.DimGray;
+            this.txtProcessingNotes.PlaceholderText = "Enter processing notes (optional)";
             this.txtProcessingNotes.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.txtProcessingNotes.SelectedText = "";
             this.txtProcessingNotes.Size = new System.Drawing.Size(354, 96);
@@ -1123,6 +1128,7 @@
             this.txtRejectionReason.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtRejectionReason.Location = new System.Drawing.Point(11, 264);
             this.txtRejectionReason.Multiline = true;
+            this.txtRejectionReason.ForeColor = System.Drawing.Color.Black;
             this.txtRejectionReason.Name = "txtRejectionReason";
             this.txtRejectionReason.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtRejectionReason.PlaceholderText = "Enter remarks(Optional) / Enter reason for rejecting request";
@@ -1407,7 +1413,7 @@
             // 
             // txtPurpose
             // 
-            this.txtPurpose.ForeColor = System.Drawing.SystemColors.MenuHighlight;
+            this.txtPurpose.ForeColor = System.Drawing.Color.Black;
             this.txtPurpose.Location = new System.Drawing.Point(156, 3);
             this.txtPurpose.Multiline = true;
             this.txtPurpose.Name = "txtPurpose";
@@ -1420,8 +1426,9 @@
             this.documentTxtBox.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.documentTxtBox.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.documentTxtBox.Location = new System.Drawing.Point(200, 180);
+            this.documentTxtBox.ForeColor = System.Drawing.Color.Black;
             this.documentTxtBox.Name = "documentTxtBox";
-            this.documentTxtBox.Size = new System.Drawing.Size(153, 20);
+            this.documentTxtBox.Size = new System.Drawing.Size(330, 20);
             this.documentTxtBox.TabIndex = 30;
             this.documentTxtBox.Text = "_____________________________________________";
             // 
@@ -1468,6 +1475,7 @@
             this.txtBoxAddress.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxAddress.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxAddress.Location = new System.Drawing.Point(401, 60);
+            this.txtBoxAddress.ForeColor = System.Drawing.Color.Black;
             this.txtBoxAddress.Name = "txtBoxAddress";
             this.txtBoxAddress.Size = new System.Drawing.Size(133, 20);
             this.txtBoxAddress.TabIndex = 28;
@@ -1501,8 +1509,10 @@
             this.txtBoxResidentName.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxResidentName.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxResidentName.Location = new System.Drawing.Point(201, 60);
+            this.txtBoxResidentName.ForeColor = System.Drawing.Color.Black;
             this.txtBoxResidentName.Name = "txtBoxResidentName";
-            this.txtBoxResidentName.Size = new System.Drawing.Size(102, 20);
+            this.txtBoxResidentName.Multiline = true;
+            this.txtBoxResidentName.Size = new System.Drawing.Size(190, 39);
             this.txtBoxResidentName.TabIndex = 27;
             this.txtBoxResidentName.Text = "-";
             // 
@@ -1523,6 +1533,7 @@
             this.txtBoxResidentID.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxResidentID.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxResidentID.Location = new System.Drawing.Point(6, 60);
+            this.txtBoxResidentID.ForeColor = System.Drawing.Color.Black;
             this.txtBoxResidentID.Name = "txtBoxResidentID";
             this.txtBoxResidentID.Size = new System.Drawing.Size(80, 20);
             this.txtBoxResidentID.TabIndex = 26;

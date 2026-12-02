@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class BarangayClearanceForm
     {
@@ -114,6 +114,7 @@
             this.txtBoxCertificateNum.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxCertificateNum.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxCertificateNum.Location = new System.Drawing.Point(146, 597);
+            this.txtBoxCertificateNum.ForeColor = System.Drawing.Color.Black;
             this.txtBoxCertificateNum.Name = "txtBoxCertificateNum";
             this.txtBoxCertificateNum.Size = new System.Drawing.Size(15, 20);
             this.txtBoxCertificateNum.TabIndex = 27;
@@ -125,6 +126,7 @@
             this.textBoxDateIssue.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxDateIssue.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.textBoxDateIssue.Location = new System.Drawing.Point(125, 627);
+            this.textBoxDateIssue.ForeColor = System.Drawing.Color.Black;
             this.textBoxDateIssue.Name = "textBoxDateIssue";
             this.textBoxDateIssue.Size = new System.Drawing.Size(153, 20);
             this.textBoxDateIssue.TabIndex = 26;
@@ -136,6 +138,7 @@
             this.textBoxBarangay.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxBarangay.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.textBoxBarangay.Location = new System.Drawing.Point(125, 102);
+            this.textBoxBarangay.ForeColor = System.Drawing.Color.Black;
             this.textBoxBarangay.Name = "textBoxBarangay";
             this.textBoxBarangay.Size = new System.Drawing.Size(86, 20);
             this.textBoxBarangay.TabIndex = 25;
@@ -147,6 +150,7 @@
             this.txtBoxMunicipality.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxMunicipality.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxMunicipality.Location = new System.Drawing.Point(180, 79);
+            this.txtBoxMunicipality.ForeColor = System.Drawing.Color.Black;
             this.txtBoxMunicipality.Name = "txtBoxMunicipality";
             this.txtBoxMunicipality.Size = new System.Drawing.Size(86, 20);
             this.txtBoxMunicipality.TabIndex = 24;
@@ -158,6 +162,7 @@
             this.txtBoxProvince.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxProvince.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxProvince.Location = new System.Drawing.Point(146, 54);
+            this.txtBoxProvince.ForeColor = System.Drawing.Color.Black;
             this.txtBoxProvince.Name = "txtBoxProvince";
             this.txtBoxProvince.Size = new System.Drawing.Size(88, 20);
             this.txtBoxProvince.TabIndex = 23;
@@ -169,6 +174,7 @@
             this.txtBoxMunicipality2.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxMunicipality2.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxMunicipality2.Location = new System.Drawing.Point(331, 437);
+            this.txtBoxMunicipality2.ForeColor = System.Drawing.Color.Black;
             this.txtBoxMunicipality2.Name = "txtBoxMunicipality2";
             this.txtBoxMunicipality2.Size = new System.Drawing.Size(153, 20);
             this.txtBoxMunicipality2.TabIndex = 22;
@@ -180,6 +186,7 @@
             this.textBoxBarangay2.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxBarangay2.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.textBoxBarangay2.Location = new System.Drawing.Point(54, 437);
+            this.textBoxBarangay2.ForeColor = System.Drawing.Color.Black;
             this.textBoxBarangay2.Name = "textBoxBarangay2";
             this.textBoxBarangay2.Size = new System.Drawing.Size(157, 20);
             this.textBoxBarangay2.TabIndex = 21;
@@ -191,6 +198,7 @@
             this.textBoxProvince2.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxProvince2.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.textBoxProvince2.Location = new System.Drawing.Point(137, 465);
+            this.textBoxProvince2.ForeColor = System.Drawing.Color.Black;
             this.textBoxProvince2.Name = "textBoxProvince2";
             this.textBoxProvince2.Size = new System.Drawing.Size(175, 20);
             this.textBoxProvince2.TabIndex = 20;
@@ -202,6 +210,7 @@
             this.txtBoxCertify.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxCertify.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxCertify.Location = new System.Drawing.Point(204, 379);
+            this.txtBoxCertify.ForeColor = System.Drawing.Color.Black;
             this.txtBoxCertify.Name = "txtBoxCertify";
             this.txtBoxCertify.Size = new System.Drawing.Size(280, 20);
             this.txtBoxCertify.TabIndex = 19;

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +15,7 @@ namespace BrgyInformationSystem
         public CertificatePendingCaseForm()
         {
             InitializeComponent();
+            btnPrint.Click += (s, e) => WorkflowUi.Run(this, () => CertificatePrinting.Print(this));
         }
 
         private void label7_Click(object sender, EventArgs e)

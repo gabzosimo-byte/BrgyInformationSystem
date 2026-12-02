@@ -49,6 +49,7 @@
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Data" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Deployment" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Net.Http" />
@@ -422,6 +423,7 @@
     <EmbeddedResource Include="residentProfileForm.resx">
       <DependentUpon>residentProfileForm.cs</DependentUpon>
     </EmbeddedResource>
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -611,6 +613,29 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\exclamation.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Backend\DataAccess\ActivityLogRepository.cs" />
+    <Compile Include="Backend\DataAccess\DashboardRepository.cs" />
+    <Compile Include="Backend\DataAccess\Db.cs" />
+    <Compile Include="Backend\DataAccess\DocumentRequestRepository.cs" />
+    <Compile Include="Backend\DataAccess\CertificateSnapshotRepository.cs" />
+    <Compile Include="Backend\DataAccess\DocumentTypeRepository.cs" />
+    <Compile Include="Backend\DataAccess\HouseholdRepository.cs" />
+    <Compile Include="Backend\DataAccess\ReportRepository.cs" />
+    <Compile Include="Backend\DataAccess\ResidentRepository.cs" />
+    <Compile Include="Backend\DataAccess\SettingsRepository.cs" />
+    <Compile Include="Backend\DataAccess\UserRepository.cs" />
+    <Compile Include="Backend\Models\Models.cs" />
+    <Compile Include="Backend\Session.cs" />
+    <Compile Include="Backend\DataAccess\WorkflowRepository.cs" />
+    <Compile Include="WorkflowUi.cs" />
+    <Compile Include="CertificatePrinting.cs" />
+    <Compile Include="Backend\DataAccess\DatabaseSetup.cs" />
+    <EmbeddedResource Include="Database\BarangayDB_Schema.sql">
+      <LogicalName>BarangayDB_Schema.sql</LogicalName>
+    </EmbeddedResource>
+    <Compile Include="Navigation.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

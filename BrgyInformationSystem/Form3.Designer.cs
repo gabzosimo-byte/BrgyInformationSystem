@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class FrmManageHouseholds
     {
@@ -241,7 +241,9 @@
             this.txtBoxSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtBoxSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtBoxSearch.Location = new System.Drawing.Point(8, 31);
+            this.txtBoxSearch.ForeColor = System.Drawing.Color.Black;
             this.txtBoxSearch.Name = "txtBoxSearch";
+            this.txtBoxSearch.PlaceholderForeColor = System.Drawing.Color.DimGray;
             this.txtBoxSearch.PlaceholderText = "";
             this.txtBoxSearch.SelectedText = "";
             this.txtBoxSearch.Size = new System.Drawing.Size(305, 31);

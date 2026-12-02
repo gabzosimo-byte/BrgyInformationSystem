@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class CreateResidentAccountForm
     {
@@ -146,6 +146,7 @@
             // 
             this.txtAddress.Location = new System.Drawing.Point(25, 375);
             this.txtAddress.Multiline = true;
+            this.txtAddress.ForeColor = System.Drawing.Color.Black;
             this.txtAddress.Name = "txtAddress";
             this.txtAddress.Size = new System.Drawing.Size(745, 50);
             this.txtAddress.TabIndex = 15;
@@ -168,6 +169,7 @@
             "Male",
             "Female"});
             this.cmbSex.Location = new System.Drawing.Point(420, 285);
+            this.cmbSex.ForeColor = System.Drawing.Color.Black;
             this.cmbSex.Name = "cmbSex";
             this.cmbSex.Size = new System.Drawing.Size(350, 21);
             this.cmbSex.TabIndex = 13;
@@ -217,6 +219,7 @@
             "",
             "IV"});
             this.cmbSuffix.Location = new System.Drawing.Point(420, 195);
+            this.cmbSuffix.ForeColor = System.Drawing.Color.Black;
             this.cmbSuffix.Name = "cmbSuffix";
             this.cmbSuffix.Size = new System.Drawing.Size(350, 21);
             this.cmbSuffix.TabIndex = 9;
@@ -234,6 +237,7 @@
             // txtLastName
             // 
             this.txtLastName.Location = new System.Drawing.Point(25, 195);
+            this.txtLastName.ForeColor = System.Drawing.Color.Black;
             this.txtLastName.Name = "txtLastName";
             this.txtLastName.Size = new System.Drawing.Size(350, 20);
             this.txtLastName.TabIndex = 7;
@@ -251,6 +255,7 @@
             // txtMiddleName
             // 
             this.txtMiddleName.Location = new System.Drawing.Point(420, 105);
+            this.txtMiddleName.ForeColor = System.Drawing.Color.Black;
             this.txtMiddleName.Name = "txtMiddleName";
             this.txtMiddleName.Size = new System.Drawing.Size(350, 20);
             this.txtMiddleName.TabIndex = 5;
@@ -268,6 +273,7 @@
             // txtFirstName
             // 
             this.txtFirstName.Location = new System.Drawing.Point(25, 105);
+            this.txtFirstName.ForeColor = System.Drawing.Color.Black;
             this.txtFirstName.Name = "txtFirstName";
             this.txtFirstName.Size = new System.Drawing.Size(350, 20);
             this.txtFirstName.TabIndex = 3;
@@ -332,6 +338,7 @@
             // txtUsername
             // 
             this.txtUsername.Location = new System.Drawing.Point(25, 105);
+            this.txtUsername.ForeColor = System.Drawing.Color.Black;
             this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(350, 20);
             this.txtUsername.TabIndex = 16;
@@ -379,6 +386,7 @@
             // txtPassword
             // 
             this.txtPassword.Location = new System.Drawing.Point(420, 105);
+            this.txtPassword.ForeColor = System.Drawing.Color.Black;
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(350, 20);
             this.txtPassword.TabIndex = 19;

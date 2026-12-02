@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class CreateRequestForm
     {
@@ -128,6 +128,7 @@
             this.txtBoxAddress.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxAddress.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxAddress.Location = new System.Drawing.Point(618, 81);
+            this.txtBoxAddress.ForeColor = System.Drawing.Color.Black;
             this.txtBoxAddress.Name = "txtBoxAddress";
             this.txtBoxAddress.Size = new System.Drawing.Size(173, 20);
             this.txtBoxAddress.TabIndex = 28;
@@ -139,8 +140,11 @@
             this.txtBoxResidentName.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxResidentName.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxResidentName.Location = new System.Drawing.Point(328, 81);
+            this.txtBoxResidentName.ForeColor = System.Drawing.Color.Black;
             this.txtBoxResidentName.Name = "txtBoxResidentName";
-            this.txtBoxResidentName.Size = new System.Drawing.Size(102, 20);
+            this.txtBoxResidentName.Multiline = true;
+            this.txtBoxResidentName.ReadOnly = true;
+            this.txtBoxResidentName.Size = new System.Drawing.Size(280, 39);
             this.txtBoxResidentName.TabIndex = 27;
             this.txtBoxResidentName.Text = "-";
             // 
@@ -150,6 +154,7 @@
             this.txtBoxResidentID.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxResidentID.Font = new System.Drawing.Font("Times New Roman", 12.75F);
             this.txtBoxResidentID.Location = new System.Drawing.Point(38, 80);
+            this.txtBoxResidentID.ForeColor = System.Drawing.Color.Black;
             this.txtBoxResidentID.Name = "txtBoxResidentID";
             this.txtBoxResidentID.Size = new System.Drawing.Size(80, 20);
             this.txtBoxResidentID.TabIndex = 26;
@@ -220,6 +225,7 @@
             "Certificate of Scholarship",
             "Certificate of No Pending Case"});
             this.cmbDocumentType.Location = new System.Drawing.Point(250, 295);
+            this.cmbDocumentType.ForeColor = System.Drawing.Color.Black;
             this.cmbDocumentType.Name = "cmbDocumentType";
             this.cmbDocumentType.Size = new System.Drawing.Size(500, 21);
             this.cmbDocumentType.TabIndex = 15;
@@ -250,7 +256,7 @@
             // 
             // txtPurpose
             // 
-            this.txtPurpose.ForeColor = System.Drawing.SystemColors.MenuHighlight;
+            this.txtPurpose.ForeColor = System.Drawing.Color.Black;
             this.txtPurpose.Location = new System.Drawing.Point(200, 75);
             this.txtPurpose.Multiline = true;
             this.txtPurpose.Name = "txtPurpose";

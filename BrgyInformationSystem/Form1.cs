@@ -1,20 +1,22 @@
-﻿
-
 using System;
-using System.Data.SqlClient;
 using System.Windows.Forms;
+using BrgyInformationSystem.DataAccess;
+using BrgyInformationSystem.Models;
 
 namespace BrgyInformationSystem
 {
     public partial class FrmLogin : Form
     {
-        string connectionString =
-            @"Data Source=.\SQLEXPRESS;Initial Catalog=BarangayDB;Integrated Security=True";
-
         public FrmLogin()
         {
             InitializeComponent();
+
             txtPassword.UseSystemPasswordChar = true;
+
+            btnLogin.Click -= btnLogin_Click;
+            btnLogin.Click -= btnLogin_Click_1;
+            btnLogin.Click += btnLogin_Click_1;
+            AcceptButton = btnLogin;
         }
 
         private void FrmLogin_Load(object sender, EventArgs e)
@@ -38,64 +40,116 @@ namespace BrgyInformationSystem
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
+            Session.CurrentUser = null;
+
             try
             {
-                using (SqlConnection con = new SqlConnection(connectionString))
+                User user = UserRepository.Authenticate(username, password);
+
+                if (user == null)
                 {
-                    con.Open();
+                    MessageBox.Show(
+                        "Invalid username or password.",
+                        "Login Failed",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
 
-                    string query = "SELECT Role FROM Users WHERE Username = admin-peralta AND Password = BIMS";
-
-                    using (SqlCommand cmd = new SqlCommand(query, con))
-                    {
-                        cmd.Parameters.AddWithValue("admin-peralta", username);
-                        cmd.Parameters.AddWithValue("BIMS", password);
-
-                        object result = cmd.ExecuteScalar();
-
-                        if (result != null &&
-                            result.ToString() == "Administrator")
-                        {
-                            MessageBox.Show(
-                                "Welcome to Barangay Information Management System!",
-                                "Login Successful",
-                                MessageBoxButtons.OK,
-                                MessageBoxIcon.Information
-                            );
-
-                            txtUsername.Clear();
-                            txtPassword.Clear();
-
-                            // Open your dashboard here
-                        }
-                        else
-                        {
-                            MessageBox.Show(
-                                "Invalid username or password. Please try again.",
-                                "Login Failed",
-                                MessageBoxButtons.OK,
-                                MessageBoxIcon.Error
-                            );
-
-                            txtPassword.Clear();
-                            txtPassword.Focus();
-                        }
-                    }
+                    txtPassword.Clear();
+                    txtPassword.Focus();
+                    return;
                 }
+
+                if (string.IsNullOrWhiteSpace(user.Role))
+                {
+                    MessageBox.Show(
+                        "Your account has no assigned role. Please contact the administrator.",
+                        "Access Denied",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning
+                    );
+                    return;
+                }
+
+                Form dashboard;
+
+                switch (user.Role.Trim().ToLowerInvariant())
+                {
+                    case "administrator":
+                        dashboard = new FrmAdminDashboard();
+                        break;
+
+                    case "staff":
+                        dashboard = new FrmStaffDashboard();
+                        break;
+
+                    case "resident":
+                        dashboard = new ResidentDashboard();
+                        break;
+
+                    default:
+                        MessageBox.Show(
+                            "Unknown user role: " + user.Role,
+                            "Access Denied",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning
+                        );
+                        return;
+                }
+
+                Session.CurrentUser = user;
+
+                // Record login without blocking authentication.
+                try
+                {
+                    ActivityLogRepository.Log(
+                        user.UserID,
+                        "Login",
+                        "User logged in."
+                    );
+                }
+                catch (Exception)
+                {
+                    // Login can continue even if activity logging fails.
+                }
+
+                MessageBox.Show(
+                    "Welcome to Barangay Information Management System, "
+                    + user.Username + "!",
+                    "Login Successful",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+
+                dashboard.FormClosed += (s, args) =>
+                {
+                    if (!Visible) Close();
+                };
+
+                txtUsername.Clear();
+                txtPassword.Clear();
+
+                dashboard.Show();
+                this.Hide();
             }
             catch (Exception ex)
             {
+                Session.CurrentUser = null;
+
                 MessageBox.Show(
-                    "Database Connection Error: " + ex.Message,
+                    "Login Error: " + ex.Message,
                     "Error",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error
                 );
             }
+        }
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -104,12 +158,10 @@ namespace BrgyInformationSystem
 
         private void guna2Panel1_Paint(object sender, PaintEventArgs e)
         {
-
         }
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
         {
-
         }
     }
 }

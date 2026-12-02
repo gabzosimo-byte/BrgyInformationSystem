@@ -1,4 +1,4 @@
-﻿namespace BrgyInformationSystem
+namespace BrgyInformationSystem
 {
     partial class CertificatePendingCaseForm
     {
@@ -121,6 +121,7 @@
             this.txtBoxDateIssue.BackColor = System.Drawing.Color.White;
             this.txtBoxDateIssue.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxDateIssue.Location = new System.Drawing.Point(131, 635);
+            this.txtBoxDateIssue.ForeColor = System.Drawing.Color.Black;
             this.txtBoxDateIssue.Name = "txtBoxDateIssue";
             this.txtBoxDateIssue.Size = new System.Drawing.Size(143, 13);
             this.txtBoxDateIssue.TabIndex = 35;
@@ -131,6 +132,7 @@
             this.txtBoxNum.BackColor = System.Drawing.Color.White;
             this.txtBoxNum.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxNum.Location = new System.Drawing.Point(142, 600);
+            this.txtBoxNum.ForeColor = System.Drawing.Color.Black;
             this.txtBoxNum.Name = "txtBoxNum";
             this.txtBoxNum.Size = new System.Drawing.Size(19, 13);
             this.txtBoxNum.TabIndex = 34;
@@ -152,6 +154,7 @@
             this.txtBoxPurpose.BackColor = System.Drawing.Color.White;
             this.txtBoxPurpose.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxPurpose.Location = new System.Drawing.Point(168, 430);
+            this.txtBoxPurpose.ForeColor = System.Drawing.Color.Black;
             this.txtBoxPurpose.Name = "txtBoxPurpose";
             this.txtBoxPurpose.Size = new System.Drawing.Size(106, 13);
             this.txtBoxPurpose.TabIndex = 32;
@@ -195,6 +198,7 @@
             this.txtBarangay.BackColor = System.Drawing.Color.White;
             this.txtBarangay.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBarangay.Location = new System.Drawing.Point(410, 323);
+            this.txtBarangay.ForeColor = System.Drawing.Color.Black;
             this.txtBarangay.Name = "txtBarangay";
             this.txtBarangay.Size = new System.Drawing.Size(134, 13);
             this.txtBarangay.TabIndex = 28;
@@ -216,6 +220,7 @@
             this.txtBoxResidentOf.BackColor = System.Drawing.Color.White;
             this.txtBoxResidentOf.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxResidentOf.Location = new System.Drawing.Point(181, 323);
+            this.txtBoxResidentOf.ForeColor = System.Drawing.Color.Black;
             this.txtBoxResidentOf.Name = "txtBoxResidentOf";
             this.txtBoxResidentOf.Size = new System.Drawing.Size(152, 13);
             this.txtBoxResidentOf.TabIndex = 26;
@@ -248,6 +253,7 @@
             this.txtBoxCertify.BackColor = System.Drawing.Color.White;
             this.txtBoxCertify.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxCertify.Location = new System.Drawing.Point(227, 293);
+            this.txtBoxCertify.ForeColor = System.Drawing.Color.Black;
             this.txtBoxCertify.Name = "txtBoxCertify";
             this.txtBoxCertify.Size = new System.Drawing.Size(93, 13);
             this.txtBoxCertify.TabIndex = 23;
@@ -258,6 +264,7 @@
             this.txtBoxProvince.BackColor = System.Drawing.Color.White;
             this.txtBoxProvince.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxProvince.Location = new System.Drawing.Point(158, 59);
+            this.txtBoxProvince.ForeColor = System.Drawing.Color.Black;
             this.txtBoxProvince.Name = "txtBoxProvince";
             this.txtBoxProvince.Size = new System.Drawing.Size(93, 13);
             this.txtBoxProvince.TabIndex = 22;
@@ -268,6 +275,7 @@
             this.txtBoxMunicipality.BackColor = System.Drawing.Color.White;
             this.txtBoxMunicipality.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBoxMunicipality.Location = new System.Drawing.Point(187, 84);
+            this.txtBoxMunicipality.ForeColor = System.Drawing.Color.Black;
             this.txtBoxMunicipality.Name = "txtBoxMunicipality";
             this.txtBoxMunicipality.Size = new System.Drawing.Size(93, 13);
             this.txtBoxMunicipality.TabIndex = 21;
@@ -278,6 +286,7 @@
             this.TxtBoxBarangay.BackColor = System.Drawing.Color.White;
             this.TxtBoxBarangay.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.TxtBoxBarangay.Location = new System.Drawing.Point(142, 109);
+            this.TxtBoxBarangay.ForeColor = System.Drawing.Color.Black;
             this.TxtBoxBarangay.Name = "TxtBoxBarangay";
             this.TxtBoxBarangay.Size = new System.Drawing.Size(93, 13);
             this.TxtBoxBarangay.TabIndex = 20;
